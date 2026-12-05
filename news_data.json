@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-04T15:32:17.459918+00:00",
+  "generated_at": "2026-12-05T16:00:12.674333+00:00",
   "item_count": 9,
   "items": [
     {
       "category": "infra",
-      "title": "ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center",
-      "summary": "Project being developed as part of a joint venture between Vistra, Diamondback Energy, and Helix",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center/",
-      "age": "2h ago",
-      "date_iso": "2026-12-04T13:10:55+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "Nvidia CEO Jensen Huang denies intentional wrongdoing during three-hour Congressional grilling",
-      "summary": "Failed to convince senators he was unaware of chip smuggling accusations leveled against Singapore-based Megaspeed",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/nvidia-ceo-jensen-huang-denies-intentional-wrongdoing-during-three-hour-congressional-grilling/",
-      "age": "2h ago",
-      "date_iso": "2026-12-04T13:00:00+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Vocus-occupied data center in Sydney sold to Australian real estate investor",
-      "summary": "Former Metronode facility changes hands again",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/vocus-occupied-data-center-in-sydney-sold-to-australian-real-estate-investor/",
-      "age": "2h ago",
-      "date_iso": "2026-12-04T12:46:25+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "AirTrunk to invest $20bn adding 900MW of data center capacity in Japan",
-      "summary": "Company planning new campuses in Tokyo and Osaka, and further projects in 'regional Japan'",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/airtrunk-to-invest-20bn-adding-900mw-of-data-center-capacity-in-japan/",
-      "age": "3h ago",
-      "date_iso": "2026-12-04T11:45:21+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Korean game publisher behind PUBG and Subnautica targets AI data center development",
-      "summary": "Krafton to invest just under $400 million as part of AI push",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/korean-game-publisher-behind-pubg-and-subnautica-targets-ai-data-center-development/",
-      "age": "3h ago",
-      "date_iso": "2026-12-04T11:42:57+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space",
-      "summary": "NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space ServeTheHome",
-      "source": "ServeTheHome",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa1JOX2pncU9lX08tWDhQVlhaSmptbDBDSHgzNnFLaW0wV0tvVVZiR01Ra2RLa1plYWJOYW5fMzdqYnZtTzF2Wjl0U2hIMWZmei0yZUxaaXVNSHhmSnA0VVEtbnplV1dDUjJPcm5rY2NfR2RxLXRwRDc1NVlINm14M1FLUmp2VHJZZTQzMUZHV0Q?oc=5",
-      "age": "1d ago",
-      "date_iso": "2026-12-03T03:23:14+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "Zoho stops training developers because it doesn’t think they’ll get jobs",
-      "summary": "Company’s private training college to focus on medical instruments and chips instead",
-      "source": "The Register · AI/ML",
-      "link": "https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169",
-      "age": "1d ago",
-      "date_iso": "2026-12-03T03:15:30+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Belgian authorities halt Google AI data center construction",
-      "summary": "Belgian authorities halt Google AI data center construction TechRadar",
-      "source": "TechRadar Pro",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc05FcFdHUDNEYVlEU2pxOHpCNHZBV096QmU2UTRMUlRpWmUya083dzdwM1FmMlVfVmNGRzdTN1FiT3EyMGhZa3E5Z3hMLW5fbG5Hd2NCNml6aEowVGR6RTJTd0RmaEk4a29xM0hOY0l3dWRvemhTRXFBZm0yaUJYbWNyWXY1d3F3TGFWX3RKdksyMk9Yd1FzeUVOanFBdVB5eVpWTEJSTVhkenEtR2FCQ24yNHdkUERUTGQxQ2RFb1plYXZMVTlLUWRhUUsxbE0?oc=5",
-      "age": "1d ago",
-      "date_iso": "2026-12-03T02:25:00+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines — warns of decline across its ‘entire set of SKUs’ due to memory shortage",
-      "summary": "AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines — warns of decline across its ‘entire set of SKUs’ due to memory shortage Tom's Hardware",
+      "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes — 3.4-mile plume equals the emissions of 3,900 cars",
+      "summary": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes — 3.4-mile plume equals the emissions of 3,900 cars Tom's Hardware",
       "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNUkM4ZVlEXzdoMFJaaG94QWphUkZKaDQzWlBPeW5RT3dnTng1S2E5ZDhfb1dLZmJMVDF0YVNQYkYxeGNLQlNjZlAxQUFCbjB3Zm1FX1Qtd1pDOW1QdUJGV0s1NWI3THk4V1h6NDY4NkJLeTM2V2I1ZDVvQmt0d29qUHF2cUs1dWhvU2hmOHNHZTZNSUJlZFFzeTdWWE95bkpsZEhQWTVTTFRqdVNxVXZCenFQUnBZa2VHVk5TREdob21TWU1CWldkUk82eWhDMVVSQ2xSckVtdjdxQ0lsUWU2UTJaUTFZQ29PSWFSaE8zc25fRGRJek9UekdVdGN0bmczQVVTSmh0RjY2YmlhMWJ4dXpNNU4tbjZWbTNKQkZrRVFCbnZfNXpXUVlmQVdLT3lBTUpzRDJvaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQVmQ4c2tDVFJWWEM4OFdWS05jbFNfTzlRQ1dyQ0JTeEN6SEZ6MTZVV2xIOGljdU5taXZQbEdMcGFCa2VONXBWbGZ1YnNPU2hTdXYzZGVTZzVaWXRnTXJnWmhiNDRodXNsWkhVWkRNOUhlTEY2bzN6ZXJZbXdIdTBrWXFOTlR3QXVyY1ZMdy1WV28zMWdwcXZpVEJrcHhBbHpNeF9kSGRhMDEwYWVOalhVLVk2TUYzOUZQaVRicWJSMHdQR1lzZTRheE9ET2NMSU1nVHI3WEZVaTZlSnYwcmI5QTFObFJzQ2ZUeXBJNlduSEUxU2FBbzd0MmlUdTMzRkNrcWRxUGhUOTlMbEoyZG5wSjdraW5yTWZwRlRqdS1hS1RELTVHVGNyX3VjZnJfajRyRGplaF9zT0lCM1hIZWc?oc=5",
+      "age": "4h ago",
+      "date_iso": "2026-12-05T12:00:00+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales — CEO shifts 3D NAND output to high-margin data center SSDs, keeps LPDDR5X and LPDDR6",
+      "summary": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales — CEO shifts 3D NAND output to high-margin data center SSDs, keeps LPDDR5X and LPDDR6 Tom's Hardware",
+      "source": "Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNd3RQRURzOW9QV0s3X2FpaUJLZnJLdnJiNVZNUFc1T1B5eUhWWWxCa0pESkxvMV9pS3V5WUFIYWl2RWpPZWlMLTE2cS1FbFNhSXphLVZMQW1uTm10eDZrUUpZYVk3bmNKSXlQYXpzYWlVakpReXN5bmVwUWs1Y1pXUVZ4c1d1TnRsa0I3RTRyZ1hSbzRLNVBUdDAydnlOXzhiekxmQmNaZEN1MmhEMzZsSTk4a2preEdNaFN3aWNENV8zenhFbmxNQkVxYjMzWHQyZ2JjZkR0bHliNXdZTmR6OWJWNTdDNjhZeFBTWWdZVkdfNmNrWVdYN1dOY0ctaUtfbjVydGhNa0lFTlJITGFaM3h6T0VpczYyYWRCd2ExN1prOV9z?oc=5",
+      "age": "4h ago",
+      "date_iso": "2026-12-05T11:30:00+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Sponsored: The progression of power",
+      "summary": "How AI and high-density workloads are catalyzing an evolution in data center power distribution",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/",
+      "age": "8h ago",
+      "date_iso": "2026-12-05T08:00:00+00:00"
+    },
+    {
+      "category": "gpu",
+      "title": "AI workload platform Baseten secures $3bn in Series G funding round, following recent $1.5bn raise",
+      "summary": "Funding will be used to expand inference platform and compute footprint",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/",
+      "age": "9h ago",
+      "date_iso": "2026-12-05T06:00:38+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
+      "summary": "Data center expected to be operational in 2028",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
+      "age": "20h ago",
+      "date_iso": "2026-12-04T19:39:36+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "ACS/BlackRock data center firm Coravel files to develop two more buildings at campus in Fort Worth, Texas",
+      "summary": "Company planning five-building campus, leased to unnamed hyperscaler",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/acsblackrock-data-center-firm-coravel-files-to-develop-two-more-buildings-at-campus-in-fort-worth-texas/",
+      "age": "20h ago",
+      "date_iso": "2026-12-04T19:37:25+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Fluidstack files for two data center buildings in Cameron County, Texas",
+      "summary": "Project located in Harlingen",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/",
+      "age": "20h ago",
+      "date_iso": "2026-12-04T19:34:42+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Microsoft and Adani Group partner on data center in Dholera, India",
+      "summary": "Details not yet shared",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/microsoft-and-adani-group-partner-on-data-center-in-dholera-india/",
+      "age": "20h ago",
+      "date_iso": "2026-12-04T19:27:41+00:00"
+    },
+    {
+      "category": "gpu",
+      "title": "AMD Zen 6 Rumors Clash Over 6GHz Boost Clocks And TSMC 2nm Tech",
+      "summary": "AMD Zen 6 Rumors Clash Over 6GHz Boost Clocks And TSMC 2nm Tech HotHardware",
+      "source": "HotHardware",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43M0hKVnNkZ2RQR0ZQbE5QRnduc0pUN3RUTXB0aU9hVlc5NGlvMFk3WUhGcWRMMGw2a3huMHFScTVVaGJpbWhJMDdVY3Rfa0M4UE9EbmJFd1ZydlpkMEJscEJMUUFYUEZnSzNQbkFR?oc=5",
       "age": "1d ago",
-      "date_iso": "2026-12-02T21:00:00+00:00"
+      "date_iso": "2026-12-03T17:45:00+00:00"
     }
   ]
 }
