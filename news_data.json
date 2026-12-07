@@ -1,15 +1,78 @@
 {
-  "generated_at": "2026-12-06T16:02:09.746460+00:00",
+  "generated_at": "2026-12-07T20:22:42.372130+00:00",
   "item_count": 9,
   "items": [
     {
       "category": "infra",
-      "title": "Why every CFO in the data center industry is suddenly worried about energy",
-      "summary": "An immense energy challenge",
+      "title": "Building the intelligent data center",
+      "summary": "This report examines how the value of intelligent operations is evolving and how operator priorities are shifting",
       "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
-      "age": "5h ago",
-      "date_iso": "2026-12-06T11:00:36+00:00"
+      "link": "https://www.datacenterdynamics.com/en/whitepapers/building-the-intelligent-data-center/",
+      "age": "3h ago",
+      "date_iso": "2026-12-07T17:19:55+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "An introduction to 800VDC in the data center",
+      "summary": "The industry is rushing to embrace high-power solutions, but standards, protection methods, and operating practices are still catching up",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/analysis/800vdc-power-data-center/",
+      "age": "3h ago",
+      "date_iso": "2026-12-07T17:08:41+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Total data center integrity in the AI era",
+      "summary": "An integrated management system for security, quality, and reliability",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/opinions/total-data-center-integrity-in-the-ai-era/",
+      "age": "3h ago",
+      "date_iso": "2026-12-07T17:01:02+00:00"
+    },
+    {
+      "category": "policy",
+      "title": "Solidigm cancels planned $45bn memory chip fab in Marcy, New York",
+      "summary": "Decision reportedly results from SK Hynix’s failure to secure equipment export licenses for China",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/solidigm-cancels-planned-45bn-memory-chip-fab-in-marcy-new-york/",
+      "age": "3h ago",
+      "date_iso": "2026-12-07T16:58:04+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "NTT Data turns to debt and equity markets to fund data center projects",
+      "summary": "Firm has previously relied on balance sheet to finance build-out",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/ntt-data-data-center-financing-debt-equity/",
+      "age": "3h ago",
+      "date_iso": "2026-12-07T16:52:54+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Anthropic is recruiting data center community engagement managers across Australia, Canada, and the US",
+      "summary": "Successful applicants would serve as an “on-the-ground presence” in the communities where Anthropic’s data centers are built and operated",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/anthropic-is-recruiting-data-center-community-engagement-managers-across-australia-canada-and-the-us/",
+      "age": "3h ago",
+      "date_iso": "2026-12-07T16:45:12+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Sponsored: Steam power reliably supports data center power needs",
+      "summary": "Modern steam systems provide data centers with reliable, utility-grade power and flexibility for long-term growth",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/opinions/steam-power-reliably-supports-data-center-power-needs/",
+      "age": "4h ago",
+      "date_iso": "2026-12-07T16:00:00+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Koç to acquire majority stake in data center cooling company Güntner",
+      "summary": "Company hopes water stress concerns will lead to more dry cooling system sales",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/ko%C3%A7-to-acquire-majority-stake-in-data-center-cooling-company-g%C3%BCntner/",
+      "age": "4h ago",
+      "date_iso": "2026-12-07T15:50:33+00:00"
     },
     {
       "category": "gpu",
@@ -17,71 +80,8 @@
       "summary": "Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit TechRadar",
       "source": "TechRadar Pro",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2VkMl9EUnhpNm1GSzJydU1rR3ZNZlFvRXdyWEwtSURLdmtFYWJIcl85Rkx3U0lTVjNPTVN0QWFXRTZpRHlyZTc1RkNpeVItaXk2WnhGVGRvenJObEYyZE5nT0h6aTFOT09fb0JYUXkyQjZnU3hpQ2EwZlhzd0FfbXh0ZmtPRC1aN1FZQzV4VEY4QU1XVno4d0MxQTJnb014U19Uc1VJaUQ?oc=5",
-      "age": "15h ago",
+      "age": "1d ago",
       "date_iso": "2026-12-06T00:20:00+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes — 3.4-mile plume equals the emissions of 3,900 cars",
-      "summary": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes — 3.4-mile plume equals the emissions of 3,900 cars Tom's Hardware",
-      "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQVmQ4c2tDVFJWWEM4OFdWS05jbFNfTzlRQ1dyQ0JTeEN6SEZ6MTZVV2xIOGljdU5taXZQbEdMcGFCa2VONXBWbGZ1YnNPU2hTdXYzZGVTZzVaWXRnTXJnWmhiNDRodXNsWkhVWkRNOUhlTEY2bzN6ZXJZbXdIdTBrWXFOTlR3QXVyY1ZMdy1WV28zMWdwcXZpVEJrcHhBbHpNeF9kSGRhMDEwYWVOalhVLVk2TUYzOUZQaVRicWJSMHdQR1lzZTRheE9ET2NMSU1nVHI3WEZVaTZlSnYwcmI5QTFObFJzQ2ZUeXBJNlduSEUxU2FBbzd0MmlUdTMzRkNrcWRxUGhUOTlMbEoyZG5wSjdraW5yTWZwRlRqdS1hS1RELTVHVGNyX3VjZnJfajRyRGplaF9zT0lCM1hIZWc?oc=5",
-      "age": "1d ago",
-      "date_iso": "2026-12-05T12:00:00+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales — CEO shifts 3D NAND output to high-margin data center SSDs, keeps LPDDR5X and LPDDR6",
-      "summary": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales — CEO shifts 3D NAND output to high-margin data center SSDs, keeps LPDDR5X and LPDDR6 Tom's Hardware",
-      "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNd3RQRURzOW9QV0s3X2FpaUJLZnJLdnJiNVZNUFc1T1B5eUhWWWxCa0pESkxvMV9pS3V5WUFIYWl2RWpPZWlMLTE2cS1FbFNhSXphLVZMQW1uTm10eDZrUUpZYVk3bmNKSXlQYXpzYWlVakpReXN5bmVwUWs1Y1pXUVZ4c1d1TnRsa0I3RTRyZ1hSbzRLNVBUdDAydnlOXzhiekxmQmNaZEN1MmhEMzZsSTk4a2preEdNaFN3aWNENV8zenhFbmxNQkVxYjMzWHQyZ2JjZkR0bHliNXdZTmR6OWJWNTdDNjhZeFBTWWdZVkdfNmNrWVdYN1dOY0ctaUtfbjVydGhNa0lFTlJITGFaM3h6T0VpczYyYWRCd2ExN1prOV9z?oc=5",
-      "age": "1d ago",
-      "date_iso": "2026-12-05T11:30:00+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Sponsored: The progression of power",
-      "summary": "How AI and high-density workloads are catalyzing an evolution in data center power distribution",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/",
-      "age": "1d ago",
-      "date_iso": "2026-12-05T08:00:00+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "AI workload platform Baseten secures $3bn in Series G funding round, following recent $1.5bn raise",
-      "summary": "Funding will be used to expand inference platform and compute footprint",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/",
-      "age": "1d ago",
-      "date_iso": "2026-12-05T06:00:38+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
-      "summary": "Data center expected to be operational in 2028",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
-      "age": "1d ago",
-      "date_iso": "2026-12-04T19:39:36+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "ACS/BlackRock data center firm Coravel files to develop two more buildings at campus in Fort Worth, Texas",
-      "summary": "Company planning five-building campus, leased to unnamed hyperscaler",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/acsblackrock-data-center-firm-coravel-files-to-develop-two-more-buildings-at-campus-in-fort-worth-texas/",
-      "age": "1d ago",
-      "date_iso": "2026-12-04T19:37:25+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "Intel Arc Pro B65 Super 32GB Promises 91% Of B70 AI Speed With Fewer Cores",
-      "summary": "Intel Arc Pro B65 Super 32GB Promises 91% Of B70 AI Speed With Fewer Cores HotHardware",
-      "source": "HotHardware",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXZZbC01UjVjdG1Wc2hEU3BjSUstSWVGNzR4RlFkNlNwY2tWX3VOd1Z3R2R2WGcwcmxQUl93bEI4Y2E2eGl0b3gzNGZrV3V6SW1wNEMwX05jZ0JYOXl4WUFKbURSV3o3QTFsMG5xMkVXTGJJZ1hYY0l4blZEQ3U1Vk5FNl9qazI0SW84SWNnb05Xc1owM1ZWYzVB?oc=5",
-      "age": "2d ago",
-      "date_iso": "2026-12-04T13:23:00+00:00"
     }
   ]
 }
