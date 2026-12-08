@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-07T20:22:42.372130+00:00",
+  "generated_at": "2026-12-08T19:12:28.109347+00:00",
   "item_count": 9,
   "items": [
     {
       "category": "infra",
-      "title": "Building the intelligent data center",
-      "summary": "This report examines how the value of intelligent operations is evolving and how operator priorities are shifting",
+      "title": "Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center",
+      "summary": "Acquired from aluminum rolling and recycling company Speira",
       "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/whitepapers/building-the-intelligent-data-center/",
+      "link": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/",
+      "age": "2h ago",
+      "date_iso": "2026-12-08T16:53:49+00:00"
+    },
+    {
+      "category": "cpu",
+      "title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak — 28-core Nova Lake CPU surfaces in benchmark rankings ahead of release",
+      "summary": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak — 28-core Nova Lake CPU surfaces in benchmark rankings ahead of release Tom's Hardware",
+      "source": "Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdnJxUnRWYVV6WFZjYU1vR1JpQWNEMHkxQ0otaXFBODB6Y0UxRk1kVHdCNl9RVzZsUXg1dXpoZ3ZicU9qYUpvTVZsSTdLMFFHaDNFWU91QzFnQ3E4b2xIZU9aeS1PbE81YmpJaHdETGlyOEtlbVFLV3dEMzJwTmMwaVFDWXMxQy1UNkVINE5wOC16bE5CTmwwVWZVU2lhbDNVTWplc3JNbDNPc3lmOHNIcjRzdjVINEM5SDM5cGh5MFZYM1l1bXI4Wl8wTGc1eGRRSFNUR3hucVdvWWdnT19ZcWtfYm1YTWQyS3dSUVpZam5RN0FFbl8yYVlMdmpYYVBRRTFyZWFadW9FbG5VN3hLVV85OUdwQQ?oc=5",
       "age": "3h ago",
-      "date_iso": "2026-12-07T17:19:55+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "An introduction to 800VDC in the data center",
-      "summary": "The industry is rushing to embrace high-power solutions, but standards, protection methods, and operating practices are still catching up",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/analysis/800vdc-power-data-center/",
-      "age": "3h ago",
-      "date_iso": "2026-12-07T17:08:41+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Total data center integrity in the AI era",
-      "summary": "An integrated management system for security, quality, and reliability",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/opinions/total-data-center-integrity-in-the-ai-era/",
-      "age": "3h ago",
-      "date_iso": "2026-12-07T17:01:02+00:00"
-    },
-    {
-      "category": "policy",
-      "title": "Solidigm cancels planned $45bn memory chip fab in Marcy, New York",
-      "summary": "Decision reportedly results from SK Hynix’s failure to secure equipment export licenses for China",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/solidigm-cancels-planned-45bn-memory-chip-fab-in-marcy-new-york/",
-      "age": "3h ago",
-      "date_iso": "2026-12-07T16:58:04+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "NTT Data turns to debt and equity markets to fund data center projects",
-      "summary": "Firm has previously relied on balance sheet to finance build-out",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/ntt-data-data-center-financing-debt-equity/",
-      "age": "3h ago",
-      "date_iso": "2026-12-07T16:52:54+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Anthropic is recruiting data center community engagement managers across Australia, Canada, and the US",
-      "summary": "Successful applicants would serve as an “on-the-ground presence” in the communities where Anthropic’s data centers are built and operated",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/anthropic-is-recruiting-data-center-community-engagement-managers-across-australia-canada-and-the-us/",
-      "age": "3h ago",
-      "date_iso": "2026-12-07T16:45:12+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Sponsored: Steam power reliably supports data center power needs",
-      "summary": "Modern steam systems provide data centers with reliable, utility-grade power and flexibility for long-term growth",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/opinions/steam-power-reliably-supports-data-center-power-needs/",
-      "age": "4h ago",
-      "date_iso": "2026-12-07T16:00:00+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Koç to acquire majority stake in data center cooling company Güntner",
-      "summary": "Company hopes water stress concerns will lead to more dry cooling system sales",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/ko%C3%A7-to-acquire-majority-stake-in-data-center-cooling-company-g%C3%BCntner/",
-      "age": "4h ago",
-      "date_iso": "2026-12-07T15:50:33+00:00"
+      "date_iso": "2026-12-08T16:09:46+00:00"
     },
     {
       "category": "gpu",
-      "title": "Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit",
-      "summary": "Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit TechRadar",
-      "source": "TechRadar Pro",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2VkMl9EUnhpNm1GSzJydU1rR3ZNZlFvRXdyWEwtSURLdmtFYWJIcl85Rkx3U0lTVjNPTVN0QWFXRTZpRHlyZTc1RkNpeVItaXk2WnhGVGRvenJObEYyZE5nT0h6aTFOT09fb0JYUXkyQjZnU3hpQ2EwZlhzd0FfbXh0ZmtPRC1aN1FZQzV4VEY4QU1XVno4d0MxQTJnb014U19Uc1VJaUQ?oc=5",
-      "age": "1d ago",
-      "date_iso": "2026-12-06T00:20:00+00:00"
+      "title": "Scala Data Centers to host Cerebras infrastructure in Brazil",
+      "summary": "Will be Cerebras' first deployment in the country",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/scala-data-centers-to-host-cerebras-infrastructure-in-brazil/",
+      "age": "3h ago",
+      "date_iso": "2026-12-08T16:09:00+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Vertiv opens UAE facility to manufacture PowerBar busbar systems for AI data center sector",
+      "summary": "Second manufacturing facility in the UAE",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/vertiv-opens-uae-facility-to-manufacture-powerbar-busbar-systems-for-ai-data-center-sector/",
+      "age": "4h ago",
+      "date_iso": "2026-12-08T15:10:34+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Clean Holding Company plots up to $12.5bn data center and gas power plant in Newton County, Texas",
+      "summary": "Could feature 3.3GW generation plant",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas/",
+      "age": "4h ago",
+      "date_iso": "2026-12-08T15:00:46+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "US data center capacity set to nearly double by 2028 despite bans and moratoriums — projected capacity close to triple if sites facing delay risks included",
+      "summary": "US data center capacity set to nearly double by 2028 despite bans and moratoriums — projected capacity close to triple if sites facing delay risks included Tom's Hardware",
+      "source": "Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUFVhUS1idVV6U2ZHQmkyYksxRklPa0RPVm1NbDExUUpsSmVIMm5qMjdvUGFvTzluY2lScEZaOVY1TzlBUm5FblM3WEx6TE5yU0t1QnFwWW1jYUZxWWt2VzJySGREcHFfcGp5WGFNMGd6TkZZeUY1NXE4UHRzNFhuS2J3RUtTbG1GWTdBb1dGTm11LUxWc0xNWFlieFVtNWEyZzcwN09neW9xNWhTbGxOdHBySHhuRWNvUkNzY2ZyNHQ5enNMdnZ4VVhuUzlvUzJmbm13ejdyQjlRek9aRWdORTg0VTBhd3NBQVp5ZmFJeW41OEdXZTdTNkticjM4M01iQlRQTkU4SkZSX0UtUEd5NlZoMWZWdkRxSndsaHJxaFVKeHNUZmxxZ0dzOFptNFYzcGw0?oc=5",
+      "age": "4h ago",
+      "date_iso": "2026-12-08T14:29:54+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Brussels slaps AWS and Azure with cloud gatekeeper status",
+      "summary": "Hyperscalers given six months to comply with Digital Markets Act as EU takes aim at vendor lock-in",
+      "source": "The Register",
+      "link": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
+      "age": "5h ago",
+      "date_iso": "2026-12-08T14:00:00+00:00"
+    },
+    {
+      "category": "gpu",
+      "title": "AI data centers will add an average of $300 to the cost of new cars next year — automakers spending hundreds of millions of dollars, scrambling to source semiconductors and DRAM",
+      "summary": "AI data centers will add an average of $300 to the cost of new cars next year — automakers spending hundreds of millions of dollars, scrambling to source semiconductors and DRAM Tom's Hardware",
+      "source": "Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOZ2N2aXE4Y0ZDLTBkODUwQThSR2xxLVk4OWtESzZQdzlpVklVa3pySUJZOHBjMDZKcFdoRmtnMkVLN0t5UkV4VFphUnR5Z0xVZDJoX256ZlQwY3doVGFONkVBYk1hLXo0cjRFYzRIaVNHLUUwdER0dzNVUkV1TzVYRVkzMUlFR3ltSjBhUENOblFKMDlSVFNPRmJkeXFRZG12NURKLURFNmNwS2ZJVXhVUGJHV3NVU2cwRXBsYnJyaHE5R1ZBZk82R1ZPbXJLeFFVVUY5bi1qNzZYTVZXeFl1Vm4yMVZLN3BjdW1YTXUwQ3lNYmtSNlBieDdfYTI4RGF6dG9fWGdnNmdZd1ZNVWZZSmZKbG1JcHZnZm11eWdVQl9nU2o1TTU2MGpOZ0tkSnV3MHpqN01EYndoak5wcmROV0RsY3hBSm9JcklnbncydmtQUQ?oc=5",
+      "age": "5h ago",
+      "date_iso": "2026-12-08T13:57:43+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Facebook owner Meta abandons use of NDAs for AI data center building — tech giant joins Amazon, Microsoft as secretive projects face backlash from communities",
+      "summary": "Facebook owner Meta abandons use of NDAs for AI data center building — tech giant joins Amazon, Microsoft as secretive projects face backlash from communities Tom's Hardware",
+      "source": "Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPeGw3VXQ4dHNaVXYtSWVjeW1mY0lmZXpwU1lvYjdGdk0ydTRHU3VtMUxCZGFia0xXRlZJSC12bHdFRWpzWXZkZGx0M19RVnFrTUgyenU3dDFTYnFGQWVsQ2FfV0NJWUFsd3UzbDQ0WnluTWt3YmJpSGJmcjlVR1NYazZVSW1wZXcxN2RsemR1LXhUbmpDNTZ5aFFmd3RPWFdsbjk3WWRhbWhLYl83eUMtSWRZV3RfazBPMGtneDBxQmhrbG5KVVZDWVh5U1VOOVlJdkxSUU5hZ0lCRGZhdENQeHZLQkk3MExpdzNEMUJTeXdoZ0lCOTRlU2VHUEhickZ4ckUwQmF4NWZLd3NwZk5aMTZfSjU1WFVLN0l6RXExSEpKd1BiblNMQU12SVByQjFYLWhUZmZn?oc=5",
+      "age": "6h ago",
+      "date_iso": "2026-12-08T13:10:00+00:00"
     }
   ]
 }
