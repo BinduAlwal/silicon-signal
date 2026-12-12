@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-10T23:40:17.460365+00:00",
+  "generated_at": "2026-12-12T00:00:35.073199+00:00",
   "item_count": 9,
   "items": [
     {
-      "category": "infra",
-      "title": "EdgeConneX plans Finnish data center campus in Vaasa",
-      "summary": "Ground broken, first phase due online in 2028",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/edgeconnex-plans-finnish-data-center-campus-in-vaasa/",
-      "age": "6h ago",
-      "date_iso": "2026-12-10T16:59:14+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Scotland opens consultation on rules to limit large-scale data centers",
-      "summary": "Could cost economy billions, data center boss warns",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/scotland-opens-consultation-on-rules-to-limit-large-scale-data-centers/",
-      "age": "6h ago",
-      "date_iso": "2026-12-10T16:54:14+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "AirJoule installs waste heat-to-water system at Data4 data center near Paris",
-      "summary": "First time the system has been deployed in a live commercial data center",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/airjoule-installs-waste-heat-to-water-system-at-data4-data-center-near-paris/",
-      "age": "7h ago",
-      "date_iso": "2026-12-10T16:14:00+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Municipal authorities in Gießen, Germany, announce plans for data center land sale",
-      "summary": "The city in the state of Hesse plans to sell multiple plots of land to facilitate a new data center development",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/municipal-authorities-in-gie%C3%9Fen-germany-announce-plans-for-data-center-land-sale/",
-      "age": "7h ago",
-      "date_iso": "2026-12-10T16:10:16+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "AMD reshuffles leadership, elevates ROCm lead Anush while McNamara gets data center nod",
-      "summary": "Rejig in place to push ‘next phase of growth’",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/amd-reshuffles-leadership-elevates-rocm-lead-anush-while-mcnamara-gets-data-center-nod/",
-      "age": "7h ago",
-      "date_iso": "2026-12-10T16:05:51+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Nscale to develop data center project at North Sea Energy Park in Norway",
-      "summary": "Neocloud has signed on to get the rights to the planned data center project",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/nscale-to-develop-data-center-project-at-north-sea-energy-park-in-norway/",
-      "age": "9h ago",
-      "date_iso": "2026-12-10T13:51:28+00:00"
+      "category": "gpu",
+      "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+      "summary": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs",
+      "source": "The Register",
+      "link": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+      "age": "2h ago",
+      "date_iso": "2026-12-11T21:56:04+00:00"
     },
     {
       "category": "gpu",
-      "title": "Panmnesia taps One Stop Systems to offer relief from RAMpocalypse with network-attached memory",
-      "summary": "South Korean startup taps One Stop Systems to bring CXL switches to market",
-      "source": "The Register",
-      "link": "https://www.theregister.com/systems/2026/12/10/panmnesia-taps-one-stop-systems-to-offer-relief-from-rampocalypse-with-network-attached-memory/5315726",
-      "age": "10h ago",
-      "date_iso": "2026-12-10T13:37:00+00:00"
+      "title": "Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget",
+      "summary": "Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget ServeTheHome",
+      "source": "ServeTheHome",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZUptM1laS1J5cE9hYUxZcDJzZjQ0a210cWZqVEFpNW5JcFVNcFVtR0I0V25odVFBdV9kOEtTT0l2ekxsNEdPN3RnUW5ieEZnZlhhREFqZFJBVVpRQTFHOVRiRFVtNmZmU1h5b0ZPbE9ldzlDOUVXV2xrRHVTcGxRN0N6SkFLNmMxNnZLRVBibzVGdFRWbU9nOW9qb2o0UQ?oc=5",
+      "age": "4h ago",
+      "date_iso": "2026-12-11T19:58:31+00:00"
     },
     {
       "category": "infra",
-      "title": "SpaceX wins vote for controversial $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition — residents boo approval after nearly 10-hour hearing, which saw concerns raised over water, power, and wildlife",
-      "summary": "SpaceX wins vote for controversial $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition — residents boo approval after nearly 10-hour hearing, which saw concerns raised over water, power, and wildlife Tom's Hardware",
+      "title": "Elon Musk plans to build massive 64ft wall around Colossus AI data center power plant to reduce noise pollution — barriers will be taller than Mexico border wall and Great Wall of China",
+      "summary": "Elon Musk plans to build massive 64ft wall around Colossus AI data center power plant to reduce noise pollution — barriers will be taller than Mexico border wall and Great Wall of China Tom's Hardware",
       "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOREhOUUdOYjVsSjlSVURRbVBMU1FWZk5ROTJpX0ItN1hLa0pfQ21zdnNSc19HLUFFS3hvTmpWN3Ytb0xqeDRrbkJwR1NPYlZwNHhraXpKbW1tcWdvaWRCTGRSb0ljT1Zad0hfckhtVDROZmVYcXBYQ3pNa2lIZUxuYlp2QVZYMFhEOFlnZ2FhTjhLVjYyUi0xWVcxYVJLcWppTkU3MEI2bEtSTUh4bWZkcnlCZ21RUTJJcG1YVlZmR2RNMHQybjQwWkVnckZyTkxBUG1Dd29LODBSZ2R1UGt3M29vd1N6elJ2azZ4S1l3Q2RLTXFSNktHa2d2QTRhdG5JUElQeGZUSjJlQTk5TlNXWkk2N2VfQlRpUWhZZTR0VzBLVloydXd5ZFFMdUlZQXl6VUFUeGxhY1BZaFVmc3ZPM2wxTnZiN05BZWE0YW9YYnROUUlBWlBNUGZZcU9LMTRhOVpWWFF1alBSejN2RW9tNllaX3BndjhNWE84S19FY0liWHJPdzc1YlVmbGZSMGVTZlpVZy1DYXZDT2dmMnJnRA?oc=5",
-      "age": "11h ago",
-      "date_iso": "2026-12-10T12:35:47+00:00"
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOOEhaMXFhRHJoODl5bk0zTi1qSThHZmhPRGU5RFJsbTg0WjBmd290azlDeHotOTlnd1VxR0RhZkM5VTJURVZERWhFTDVZYUtwR0E1ZmJ4SHRZTXpfM0laWWpicmEyd25maHk1MEJtd3dJVGRLT0hxaU14WDRFWHA1MUpVUWNTMlpmT3BfaEVsTlVrS185THdyS3gxTWh1OGhpdjl5dmU4dW9JaWVBbUg5WXJtVWcxQTBYMkRXZllkX0d3T1dIR1ZDTVd3WDRIUWVkSDF1YTcwSnE1bXVFUHNVdGNfVDZ0TUxXeXRCYm8tSFBCcFFrcEd2a3QzRWkzN1FsZXBkWVdNZDJ5aHBQMVFqRmxvSDN3T1dtOHFSWTVmR3RMczBBN0VrV3NJcnI1ekNuRVVqVFpwdVRQMWhOdWN1NFNNRWZ6SnZaQmdvV0p3ZlJwYzd6eXJpMjg1SQ?oc=5",
+      "age": "5h ago",
+      "date_iso": "2026-12-11T18:40:23+00:00"
+    },
+    {
+      "category": "gpu",
+      "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin",
+      "summary": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin…",
+      "source": "Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNU2p4V2hQRWRJUW5JZ1pxNWRjR09JR1d5TzAwMU5PbzlBZVV3M3I2UnNkT0NCeGtDcGVfRGxldG1UTlNCTlNJV0ZiVTNGcHB3ckQ1V1JocDZ1YWNUcUNodEV2NGZBalQ0b2JCcmFsd3d2bENFNTVvdEppSkpfaFBrOVBqMDB2ZGNUaEZDTzNKQlRNQk1vY3ZrbVZHZnI0NGstZ0QxRnZITGdwY1JqY2FKd0FidzcwbThYLU1sXzlCa2I1MXI5eDJqcmhtLUpQOGZGVGpQRTNveXduSThMVW05MkdwUW93NTZ1Z1hPLWdpVFhrNlhxUzR6eGdocU9HWFgzdDdYazFXVkt4NVhsSTViU2xVeXNPVGp1aHhjbUNscm01eWhTWWZrZ3A5Uk5NbDVkMlVUejFfWm5mMjdWUlFJZHl6ZFZybkdiMWxKU2FhazU1eC05akdWOHpNTFZlSnR2WlBhMHVxLTFUV080TGdfaGtRSUxiYWYwVFdxaUl6V3VtbWdBaWd4TGRkajg1d21xTEFoTVBrNF82dG5tRnVEUHFZWllCZU8wVWc?oc=5",
+      "age": "6h ago",
+      "date_iso": "2026-12-11T17:49:54+00:00"
     },
     {
       "category": "infra",
-      "title": "MPs press datacenter lobby on water, sovereignty, and local community say",
-      "summary": "Industry backs national planning route but says high power costs rule out US-scale AI campuses in Britain",
-      "source": "The Register",
-      "link": "https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553",
-      "age": "13h ago",
-      "date_iso": "2026-12-10T10:34:00+00:00"
+      "title": "Sea gets approval for 40MW data center in Singapore",
+      "summary": "Will be located in Jurong Island Data Center Park",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
+      "age": "6h ago",
+      "date_iso": "2026-12-11T17:23:37+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Data center project in Reșița, Romania, canceled",
+      "summary": "The development in western Romania failed to secure the requisite power, fiber, and water network connections",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/",
+      "age": "7h ago",
+      "date_iso": "2026-12-11T16:44:38+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+      "summary": "Company is joining Fontainebleau Digital and Warfield 18 LLC as development partners",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
+      "age": "7h ago",
+      "date_iso": "2026-12-11T16:42:01+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+      "summary": "Disqualifies 18 proposed projects as part of data center audit",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
+      "age": "7h ago",
+      "date_iso": "2026-12-11T16:37:24+00:00"
+    },
+    {
+      "category": "gpu",
+      "title": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\"",
+      "summary": "Hopes the efforts will prevent chips illegally being sold on to China",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
+      "age": "7h ago",
+      "date_iso": "2026-12-11T16:26:49+00:00"
     }
   ]
 }
