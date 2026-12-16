@@ -1,69 +1,60 @@
 {
-  "generated_at": "2026-12-15T02:59:58.939369+00:00",
+  "generated_at": "2026-12-16T02:43:21.083581+00:00",
   "item_count": 9,
   "items": [
     {
-      "category": "gpu",
-      "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
-      "summary": "Chinese model house reveals DeepSeek V4.1-Flash trained on combination of Nvidia GPUs, Huawei NPUs",
+      "category": "infra",
+      "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
+      "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
       "source": "The Register",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
-      "age": "7h ago",
-      "date_iso": "2026-12-14T19:15:00+00:00"
-    },
-    {
-      "category": "cpu",
-      "title": "Windows Task Manager loses track of CPU speed after update",
-      "summary": "Actual performance is unaffected, but the tool's original developer says the bug makes him wince",
-      "source": "The Register",
-      "link": "https://www.theregister.com/systems/2026/12/14/windows-task-manager-loses-track-of-cpu-speed-after-update/5316436",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
       "age": "8h ago",
-      "date_iso": "2026-12-14T18:41:58+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Space compute for who?",
-      "summary": "Unpacking demand for the orbital data center revolution",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/analysis/space-compute-for-who/",
-      "age": "9h ago",
-      "date_iso": "2026-12-14T17:16:53+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "The AI memory shortage is also an architecture problem",
-      "summary": "How much useful work can each terabyte deliver—and how much power, bandwidth, and rack space does it take to deliver it?",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/opinions/the-ai-memory-shortage-is-also-an-architecture-problem/",
-      "age": "9h ago",
-      "date_iso": "2026-12-14T17:00:44+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Soluna and Applied Digital close JV for Project Dorothy 3 data center in Texas",
-      "summary": "ChronoScale signs a ten-year lease for capacity",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas/",
-      "age": "10h ago",
-      "date_iso": "2026-12-14T16:50:24+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Stack Infrastructure and OpenAI consider data center in Watford, UK",
-      "summary": "Stack lining up \"several billions\" in investment for project",
-      "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/stack-infrastructure-and-openai-consider-data-center-in-watford-uk/",
-      "age": "10h ago",
-      "date_iso": "2026-12-14T16:50:12+00:00"
+      "date_iso": "2026-12-15T18:38:00+00:00"
     },
     {
       "category": "gpu",
-      "title": "Fiber density in AI clusters: Why lanes and tiers drive network growth",
-      "summary": "How AI clusters multiply fiber from the accelerator port to the campus, and how to plan for it",
+      "title": "Automotive tech company Rivian unveils inference card powered by its custom RAP1 chip",
+      "summary": "STAR inference card will serve as interface between vehicles and the company’s in-house simulation infrastructure",
       "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/whitepapers/fiber-density-in-ai-clusters-why-lanes-and-tiers-drive-network-growth/",
+      "link": "https://www.datacenterdynamics.com/en/news/automotive-tech-company-rivian-unveils-inference-card-powered-by-its-custom-rap1-chip/",
+      "age": "9h ago",
+      "date_iso": "2026-12-15T17:00:48+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "AWS Chile cloud region now generally available",
+      "summary": "One month after it was available to select customers",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/aws-chile-cloud-region-now-generally-available/",
+      "age": "9h ago",
+      "date_iso": "2026-12-15T16:50:38+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Visa to establish data center in France",
+      "summary": "Will be home to the payment card services' European data center",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/visa-to-establish-data-center-in-france/",
       "age": "10h ago",
-      "date_iso": "2026-12-14T16:38:57+00:00"
+      "date_iso": "2026-12-15T16:42:39+00:00"
+    },
+    {
+      "category": "gpu",
+      "title": "Palit's First Mini PC Packs 20-Core NVIDIA RTX Spark Chip And 128GB RAM",
+      "summary": "Palit's First Mini PC Packs 20-Core NVIDIA RTX Spark Chip And 128GB RAM HotHardware",
+      "source": "HotHardware",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDFVd1JWSTJMck5weXUtUi1xZDB0bzdKWWJIbUFXaHV5UXVSeTlQSTBCTUptY0xsaWw4SmVKOHkzRXV1LXU5VHpWLW9pM0tGQkJnYW9tSjRlVmtzZmRkVzROTDY2R3o3UEF3TzdwVjRISXNyUjlpSklMcTdDdkZncEdYYVVZRUh2N2d5Zm51dXh5aDRSX01vamJpOA?oc=5",
+      "age": "12h ago",
+      "date_iso": "2026-12-15T14:19:00+00:00"
+    },
+    {
+      "category": "gpu",
+      "title": "Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia’s vGPU license — developer’s tests show near-passthrough CUDA speed, but a third less OpenGL performance",
+      "summary": "Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia’s vGPU license — developer’s tests show near-passthrough CUDA speed, but a third less OpenGL performance Tom's Hardware",
+      "source": "Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPT09hQ1pxNUo1czBSdE5iTnFrNGZ3eFJTUEpMRXNmYXNnSE5SY1RwMzhUWEhRZ1daQjFEWHRSejJmSGVPWlBmVTBYc19yX19KVzlya1ZaUTZSV05LWnlibm94ZE9ienY2MjZocFN0SS0xYVVVQmNGb0E3eUNWRUVkYVBGVlo2aVZfd21RQWY2R0I4X1VxUUZwNjVfOFpaUTV3dUEwbWpjM0llYVJvaU5CUl94NVR0WXFlNHJ2bndsM19lYXNEZEs3ODliLWhVUFdsSEJkN251cEIwNTNzOW1ESGwza2xDQnI2UTZMbmh3UUMyc1RfQ05rZTdTN0lKQndJNGc1U2ZBeWxqNy0tdDFYZ19sLWRpdEEwUE91MnZZNmlIcUMzR016cHdFMHozdlNUYWNXWjhvSlJPdWEtdV9UU1JJVHdQTDEzQUc5ZDJmcmsxTVQtVVlvdnFJVXU?oc=5",
+      "age": "1d ago",
+      "date_iso": "2026-12-14T10:05:00+00:00"
     },
     {
       "category": "gpu",
@@ -71,17 +62,26 @@
       "summary": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the chips DeepSeek used for V3 Tom's Hardware",
       "source": "Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
-      "age": "1d ago",
+      "age": "2d ago",
       "date_iso": "2026-12-13T12:05:00+00:00"
     },
     {
-      "category": "gpu",
-      "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations — $200,000 pay offers and stock options threaten Taylor fab's 2027 2nm ramp",
-      "summary": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations — $200,000 pay offers and stock options threaten Taylor fab's 2027 2nm ramp Tom's Hardware",
+      "category": "infra",
+      "title": "Elon Musk plans to build massive 64ft wall around Colossus AI data center power plant to reduce noise pollution — barriers will be taller than Mexico border wall and Great Wall of China",
+      "summary": "Elon Musk plans to build massive 64ft wall around Colossus AI data center power plant to reduce noise pollution — barriers will be taller than Mexico border wall and Great Wall of China Tom's Hardware",
       "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRHlmMjlKWWd0SUFPbVppSW1UVTI2MW0tYlMwQ0RRZUlWVUtFMEh1cThaR211RFFNdUxibUNpOEFwZl9WX25XeFdYRW5IeFV5NkNXZ25HMlBMc0N3eFJtTUpBYUtleEhtSUEyT2FCNXlMV2NqVWdwcmhBcUxqNWVkN2pNQkZQcUdsanR4cXhrNmRXYzV0LTNZTTZHOVlic0FkaU80TEhuYmlzNjRCOTBjTDFOWGJHa0RLb3Q2Tm5DOXVLMGlYc1RabnVwM0ZCRWhFWEt0TmEzU2pRdndCV2s1SGdqM09CNHdadTVsc2F4cGU5aVNoWVlDWjNvTWZxWjh0QkxLQ2U2NlpkMlhUN3dNQnAxR0FnUlhFakhwMHY3LURHam43SzZlZ2ZIWEdUVVZzcVZiMjZzVlNYNzQ2TmVJaA?oc=5",
-      "age": "2d ago",
-      "date_iso": "2026-12-12T11:05:00+00:00"
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOOEhaMXFhRHJoODl5bk0zTi1qSThHZmhPRGU5RFJsbTg0WjBmd290azlDeHotOTlnd1VxR0RhZkM5VTJURVZERWhFTDVZYUtwR0E1ZmJ4SHRZTXpfM0laWWpicmEyd25maHk1MEJtd3dJVGRLT0hxaU14WDRFWHA1MUpVUWNTMlpmT3BfaEVsTlVrS185THdyS3gxTWh1OGhpdjl5dmU4dW9JaWVBbUg5WXJtVWcxQTBYMkRXZllkX0d3T1dIR1ZDTVd3WDRIUWVkSDF1YTcwSnE1bXVFUHNVdGNfVDZ0TUxXeXRCYm8tSFBCcFFrcEd2a3QzRWkzN1FsZXBkWVdNZDJ5aHBQMVFqRmxvSDN3T1dtOHFSWTVmR3RMczBBN0VrV3NJcnI1ekNuRVVqVFpwdVRQMWhOdWN1NFNNRWZ6SnZaQmdvV0p3ZlJwYzd6eXJpMjg1SQ?oc=5",
+      "age": "4d ago",
+      "date_iso": "2026-12-11T18:40:23+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection — operator complains of unfair ERCOT reclassification following Governor Abbot moratorium",
+      "summary": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection — operator complains of unfair ERCOT reclassification following Governor Abbot moratorium Tom's Hardware",
+      "source": "Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQU2tBMUhkSjZ2ZmtFUWVYR2ZkM3ZxdEJKTEJGQjhWUFIyejBJWi1QbDNCRlp3eFB5ei1HYktnN1lCdVJKNXdIREROOVVDWDd0TmE2aWFzeGJzRC1abXhEVlJuNXBvdjNSdzFpTUNSMHB0b2VkYzdXSFQxYmVvVGRBZDcwSENhRXZpTk10VHJtT0JMcU9YYm1vODZDV19lVHNJNGNYemlyNy1LalFPc1lnY29acWNQVVRLZnpxcE9BdUdTMHRWSW04NFFMeDJEcEpERThwRDV6ZmJMRnlQVDNKMy00WE9objBRWjlEdUNpVGJ2X2xGdV96aHA2LVlXdjV3Q19hYjFQUGpieDNua3ItVUNzT29KTU8zUVlNd2FwR2tRLVRZaXFtZzg1TGlRQWlSbVR5Tmc4MkVMMHJZZjBxMUhGUkdGSkwtY2k2MTl3MXhBZFVkOEFjNnJyTGhHSHFoVUVWV2NB?oc=5",
+      "age": "4d ago",
+      "date_iso": "2026-12-11T14:22:13+00:00"
     }
   ]
 }
