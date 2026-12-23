@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-22T14:43:16.646388+00:00",
+  "generated_at": "2026-12-23T14:31:15.424693+00:00",
   "item_count": 9,
   "items": [
     {
       "category": "gpu",
-      "title": "Rocket firm Blue Origin closes $10bn+ funding round",
-      "summary": "Nvidia and OpenAI among backers of Bezos's SpaceX competitor",
+      "title": "The 10 Hottest Semiconductor Startups Of 2026",
+      "summary": "The 10 Hottest Semiconductor Startups Of 2026 CRN",
+      "source": "CRN",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHpyYmZGczRJd3lsRldKMXpmeXg0c0I4cVRlVDgtMmtJR0Zjd01aNEszbzJsYTRHTXdOUDRFVGZnM0x4UkgxcXgzLUZPaDhFX3JLb2E3a2JLdURNaTBoUDEyZ2VPdkptaWpMQkxzb2M4RUpiUTI2OWNEakFvMzN5eG1xZzdITE5JOU0xNmpNNXpCY2J3VUNVRTE1LVBmWnM?oc=5",
+      "age": "just now",
+      "date_iso": "2026-12-23T14:00:00+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+      "summary": "Will spend up to $6.1bn on the project",
       "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/news/rocket-firm-blue-origin-closes-10bn-funding-round/",
-      "age": "3h ago",
-      "date_iso": "2026-12-22T11:06:39+00:00"
+      "link": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
+      "age": "1h ago",
+      "date_iso": "2026-12-23T13:14:29+00:00"
     },
     {
       "category": "infra",
-      "title": "Energy storage strategies for the data center power chain",
-      "summary": "Tailoring for scale, speed and flexibility",
+      "title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
+      "summary": "First phase of the project will have a capacity of 135MW",
       "source": "DataCenterDynamics",
-      "link": "https://www.datacenterdynamics.com/en/whitepapers/energy-storage-strategies-for-the-data-center-power-chain/",
-      "age": "5h ago",
-      "date_iso": "2026-12-22T09:30:00+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "Our First Look at AMD EYPC 9006 Venice in SP8 with the ASUS RS720A-E14B-R32U",
-      "summary": "Our First Look at AMD EYPC 9006 Venice in SP8 with the ASUS RS720A-E14B-R32U ServeTheHome",
-      "source": "ServeTheHome",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR2tCYkMycFpFODdVb3Y0LVh5eXVoT1hjMEYwbHlqTzR2R1UybERnNDBhS0tiV1JIdFZMWWdMRHVqWlowamFqMEQ0My1OTzZVZE1GVGJMNy16VjFpUzRmdXI4eVRuN054SFR6amZxbWZpYktGVzdtV0dnZ0cxT1BEMFl4Xzc2WmdGbE1IZVhBSDlTbGxMODJTNENBc2RKRDF6U1Z6QnVMclR1dw?oc=5",
-      "age": "22h ago",
-      "date_iso": "2026-12-21T16:39:37+00:00"
+      "link": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
+      "age": "2h ago",
+      "date_iso": "2026-12-23T12:22:49+00:00"
     },
     {
       "category": "infra",
-      "title": "Chinese shipments keep arriving at Ohio data center site with some irregularities",
-      "summary": "Chinese shipments keep arriving at Ohio data center site with some irregularities TechRadar",
+      "title": "eBay plans 24.9MW data center in Carson City, Nevada",
+      "summary": "First data center outside of Utah",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/",
+      "age": "2h ago",
+      "date_iso": "2026-12-23T12:17:29+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
+      "summary": "Unveils new strategy to meet surging demand",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
+      "age": "2h ago",
+      "date_iso": "2026-12-23T12:14:55+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+      "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/",
+      "age": "2h ago",
+      "date_iso": "2026-12-23T12:07:43+00:00"
+    },
+    {
+      "category": "gpu",
+      "title": "SpaceX is reportedly working on its own AI chip with Broadcom — but Elon Musk says it's 'not true', at least for now",
+      "summary": "SpaceX is reportedly working on its own AI chip with Broadcom — but Elon Musk says it's 'not true', at least for now TechRadar",
       "source": "TechRadar Pro",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSTVkZ3dBUWtFQ25ITklXSG9acFVIYzl3THlaRUlUbmc2U3dKWVEtcktCU0d2UHljT3BVU1pmSW01MEFGbk5uRGVxYm5Qbk44bk90MVlOYjlqR2djeVI0WldZdDY3Wll5TkRrVEhhYm1aUjFFX21rZkQxam96QU4tdklsSVV0MFF3TFR1YS05bGJwbmhuT2plVGJZQ1hZLWctWF95TVl3S1RFbF9uWWlhM2pNb2hvOXpGVjlRMmdScXp2Y0Ftcm1iaVFnXy1hUUwwLXdIZG83aWJFeTFBUURCd3pGZENTbVNGdDYwNlZwREQza1J2LTJiUHNNYXhqNEs3UC1SQkYxc2xNTjA?oc=5",
-      "age": "1d ago",
-      "date_iso": "2026-12-21T09:25:33+00:00"
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUHBWNWxNaUpDT0ZnUWJSXzluVHBiNDl1Rjg1MDM0SzJuZ1dVbVhZSXlFb01VOF9wUlAzWm9LYVVNTWxXUnROUnBHVG1pZEJydEQ2Z1NyM1BlOUVtYkpPZ05SN1Q5NUNHN3ZSTlItMk9CdU51TF9Sa0hCWWZ4bWtsTUhDNDRFSTJudzR0b0xVUWV2SDdQY18xU21UVGR3SUNBX0Joc1pPamVGQ3VXb244Q1AxNkxpRlhoelBoeXNFOWJyUlBYdTZUMW5CNG9jVkpkdi1DenM1QQ?oc=5",
+      "age": "13h ago",
+      "date_iso": "2026-12-23T01:10:00+00:00"
     },
     {
       "category": "gpu",
-      "title": "Nvidia is letting Amazon take up to a year to pay for its AI chips — so why is it being so flexible when other companies like Meta only get 90 days?",
-      "summary": "Nvidia is letting Amazon take up to a year to pay for its AI chips — so why is it being so flexible when other companies like Meta only get 90 days? TechRadar",
-      "source": "TechRadar Pro",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMmNjdy1aQUVpcE9ob1B5Uy1FaTFzTlEteS1mQVUxWDNPM0x1Rlk4TUI3SFlNajdIT3ZkcmRGV0FNdDRBbmw5NHNqU0JIYzRVdHlSMFFVbDhVWGx3SWIyekJobG5aSkhpRVZpdUlHV1lHTUZCQ0I2YnVJb2JGdFVDckNiRU1PNDFGSVA0d0huZlhWWU01azJqVU9qWXBGc2RRaWU4VGFpZ0xEZTBuMy1hY1ZlTmpOcjJRNDNiOFhFZGtoVkc0eWFndWVkeWs0X1R6OHA4eVNSc2Rnb2RlWUNITGF4OE5FY2FBd1NiTjB3dEFOU1ZuSlc5ekJKVmMtcHhndjFjbzBB?oc=5",
-      "age": "1d ago",
-      "date_iso": "2026-12-21T01:05:00+00:00"
+      "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
+      "summary": "Most of the restrictions were already in force, and what remained were threats of action to be determined at a later date",
+      "source": "The Register",
+      "link": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
+      "age": "19h ago",
+      "date_iso": "2026-12-22T19:20:23+00:00"
     },
     {
       "category": "infra",
-      "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions — 56 added in eight months, highlighting calls for geothermal and small modular reactors",
-      "summary": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions — 56 added in eight months, highlighting calls for geothermal and small modular reactors Tom's Hardware",
-      "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQbjRxQ1gxTG52bUkwWXBPQkpGQnltU2RtOVJDM0VXSXNMM0ltTnNtVjJJWEZpY0hCWWFxeF9GekxneXRVTUVXbVdXUkI4TTNpSXoxbHpHcFEzSHRmbjA5WllDOFFvWVMtQnlYNVVuaGZqMzFERzdLcmdPbnhrNk1QRTB3YkVlMFE3LVkxeGpqNno3dGp5YlV6V3ZtTFJvbU5lT0ZXY250SzIxT09VVGNFT1drRXJ5ZnNmekxMLW1lWmcza1lKRTdnZXdWaU1WdW8wbUNpa1Z0bWhoaE56SWcxUW05VHFUTEluQXBxUWJFVkMzVVZwNHd1Z2RiUmpWX011RmRITm85VVE0SVBza292SlZtZHdicEtpMjI3Mm8wdlZMeTZGbGZzaFZ0YzZTN1UzUWVTUXcydkc3MzNEQkJLOVJVUGVtMUdpdG1lYlRBRnFFak52bjVLdl9B?oc=5",
-      "age": "2d ago",
-      "date_iso": "2026-12-20T11:50:00+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "AMD’s Venice SoC: Navigating the Data Canals",
-      "summary": "Hello you fine Internet folks,",
-      "source": "ChipsAndCheese",
-      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "age": "2d ago",
-      "date_iso": "2026-12-20T00:16:17+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "PowerColor RX 9070 XT Red Devil Relics Turns Your GPU Into A UV Puzzle",
-      "summary": "PowerColor RX 9070 XT Red Devil Relics Turns Your GPU Into A UV Puzzle HotHardware",
-      "source": "HotHardware",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2JPVDBEMzFTdmVwT1ZzV1hpaG9yOUZMLUNuVUd3dFg1aDFtT0RvSklOR3BRbWM2alVaTGZSWl9tNjJqanRyWGhHbjZEWDdXZE1lVVNaa09RTFMtQVNSb0pSUUE2VFF2SWprR2JrYnRpQ0ZQeVdqMVRjREhZRGltQVBqLUM4QWZYSFBZTw?oc=5",
-      "age": "3d ago",
-      "date_iso": "2026-12-19T10:36:00+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model — off-site usage still offsets much of the benefit of the cooling system",
-      "summary": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model — off-site usage still offsets much of the benefit of the cooling system Tom's Hardware",
-      "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNZ1VWdENLNkdWbUZjNGZHMm1IRkJtVUVlTlAxeUZwUnNCN3VXMXhEYjhsMlVwN2xsaV90aFpOVklYT1pvbUYxbFZyLTR2ZGJJY1VwV1hqVUFTY2pJTmVDQVd0WnhiRnRUNFotalNhOHRYeFVkN3lhYzlPZnNQTjF6REFfVkVJRUhBWW5PWk5mcW85T2FhWGc0ZHhRa3NRYWZlX2lBaFJzTnRmZ3hocGxsM1o2bkNUMzVwSXZGVGNVWlItUy0wTTJISFhNUHdsbnctQVMxampPSlJpSS02ODE2eHBjdXIyMnphb3UtbUFaTF9xRWR6NG1qcFhFeGlVUkRZd3B5VUJQM3puZkN2WlZ6YUg0UW14c1Azam5meURCUE5KNXpkeGFyY3lIdWVUNjByblZaNlBibWI0QnFJZmxpV3VIU2dwLUFOYS1UVjB1LXlGdm1GVzV3STZjR09BOXlhSFhPc2dn?oc=5",
-      "age": "3d ago",
-      "date_iso": "2026-12-18T16:00:00+00:00"
+      "title": "Nebius signs $778m GPU deal with State of Israel",
+      "summary": "Part of broader move to boost Israeli AI capabilities",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/nebius-signs-778m-gpu-deal-with-state-of-israel/",
+      "age": "20h ago",
+      "date_iso": "2026-12-22T17:38:45+00:00"
     }
   ]
 }
