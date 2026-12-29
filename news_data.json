@@ -1,15 +1,51 @@
 {
-  "generated_at": "2026-12-28T17:23:57.118450+00:00",
+  "generated_at": "2026-12-29T15:31:35.713607+00:00",
   "item_count": 9,
   "items": [
+    {
+      "category": "gpu",
+      "title": "The 10 Biggest Intel News Stories Of 2026",
+      "summary": "The 10 Biggest Intel News Stories Of 2026 CRN",
+      "source": "CRN",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1lsenpwQ1plaVBFZzRfWEM0Uk5CMEtKdE5nbzJXUE83WE14T3lpV0pseHZ5ejFBMWhxb2h6Y3RwSThYWkpXdTRqbERVd0VtRTl5VmZHZjZMNGppTmItekFVb1BaRWFIRnRLWm9MUldZMVkyYzRKRkRZSUp3T2FxMndta0tVZG5la0F0T29nN3pFQS1lTFZ5aTRB?oc=5",
+      "age": "just now",
+      "date_iso": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+      "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+      "age": "7h ago",
+      "date_iso": "2026-12-29T08:01:00+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+      "summary": "How many ineligible services fit on the head of a pin?",
+      "source": "The Register",
+      "link": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+      "age": "14h ago",
+      "date_iso": "2026-12-29T01:28:51+00:00"
+    },
     {
       "category": "gpu",
       "title": "Singapore charges former Nvidia customer Megaspeed over $162 million AI server smuggling conspiracy — embattled firm faces fines up to twice the alleged fraud proceeds",
       "summary": "Singapore charges former Nvidia customer Megaspeed over $162 million AI server smuggling conspiracy — embattled firm faces fines up to twice the alleged fraud proceeds Tom's Hardware",
       "source": "Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOSVI4Y1k0T0lOME1ISnZQRWI1aThnSnQ2Qi1qMDh6THpJYldHOWZZMUhJX2JCRE4wd2JlVVJSV0ZubUFhMTdtNjhSWmw4cXoxUkdKX0hKUklUcU1tR2laZFUzemhQU0NKREQzR2hfVmMybktaX2dRYndRS3NsdHRNdnYzcWFCN3VKOEd6cDdka1RQWHhJSjFudHFHQWhMalNuWllHakdocXJLNlowbFkzZm40OXhlejNVcmE5bWttSmdjNVA5ZjRiX2FaY3NNY09nV2lyMFU5VUZPOWdLVng1R2lUMFQ0UWxRNEVRTXpsekpsZU9yUmt6MlI3a09YdEJVNXVNd24wTzVNTUVDNEpta3lsUDRnNGZNVjlIYXYtZlFZQTZpa29mSlJEaERCcmViZ09KeHhKeG1YbUJocFRFQQ?oc=5",
-      "age": "3h ago",
+      "age": "1d ago",
       "date_iso": "2026-12-28T13:28:14+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "US data center permits jumped 83% to 2,080 in 2026, tracker says — nearly half were in Virginia, where the busiest county has paused votes on new projects",
+      "summary": "US data center permits jumped 83% to 2,080 in 2026, tracker says — nearly half were in Virginia, where the busiest county has paused votes on new projects Tom's Hardware",
+      "source": "Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVVMzTWxTV0Nzc2hvTUV6bWRMU3Y0dk5VMnhPUFVzMjZYNEdqTzV0NWNwZDRhSWNIUmxuaktFWWZpeDlSLU1pU2FKWWZ4ZVY5SUtVYzMwSHQwNHRjNm8xdDhxQTlIbXc5UlVMOGVJMU5KUXVOSG02MzFfTVdpUXpfcFdqRHNXNjgzbUs5NmRlWTNsTjFzYXZMdnpEOUFDTk9kLWF2UzlVdEpLR3MwMnlHVlBCOENtc1RpamdnVWk4YV9heVpsTXZxUTNBLVNXYnNscXNZVUFGQXk3U0VZLWpjNWt4T3VERjVZV2tfU2pCYnZEVS1VTGFjTlBGNnhKQmJrYWFYQ1hPSE9rNFpnWVpqYlUwVFRaanFEUnlMV2QxNVd6NWQ2R3oyWi0yTlVuSDZhQjB3ZkZueFA?oc=5",
+      "age": "1d ago",
+      "date_iso": "2026-12-28T12:24:33+00:00"
     },
     {
       "category": "gpu",
@@ -17,17 +53,8 @@
       "summary": "Nvidia's China troubles could hand Intel its biggest AI breakthrough yet TechRadar",
       "source": "TechRadar Pro",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdTA2b0ExQzE4a0hNaG5yUXMweXgxSVUzNHNicHp2TThKT1laSDJ4N0Ywc3Zrc2lmZmNPN0lyOFRXOTBHM2FPT1c3Q1dPeklIRkJ6WDB3MzZTU2RnMzU5QnJBTC1JZ2tOcWNmY25MNFJQNVViOFhXbTVLMENmU0FLR2VrOTBvdGRtbWI1T1NqZm5VS1BYSUxUeE5HOEtndXRVXzZTWmg0VTFvZlBCb3p3NnBzMXNqYWJCc0NtUW90cmJSdHJOLWtWSFNObHVtc3luc3lnQWtSdkwzTFlUdXdVNzlEOTJTVXRrdkNnWjhNeXAtbkg2UUpEZ2xINGVNZ25YQXZieWNIMUFxQXI2MDhR?oc=5",
-      "age": "18h ago",
-      "date_iso": "2026-12-27T23:05:00+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
-      "summary": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers Tom's Hardware",
-      "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5?oc=5",
       "age": "1d ago",
-      "date_iso": "2026-12-27T14:00:00+00:00"
+      "date_iso": "2026-12-27T23:05:00+00:00"
     },
     {
       "category": "gpu",
@@ -35,7 +62,7 @@
       "summary": "A new AI architecture cuts inference energy by over 96% TechRadar",
       "source": "TechRadar Pro",
       "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxPMjg0cE92aTdlOTRoaWVGQm95dDg2dzBfdU1TTzhGTVR2bjNpdzRXaXBpQXlKU3A1WVp4eGlBaTFHM0Q2Rnp4bHAwMVR4ZlJWLVRISVRGSzlVYlNzUkJlUTZHcnQwTXBxdG1iZU9BdVhOUVU1YWtnajlBVDlLazdzV05jdTBhNWJaYmxsaUFVaXh6Wnh1M05tSzB0cmwtRzc5NzZQdXNZZWlxel9Rc0JwNGhuWDZ4UWdOcnc5WmtfZF9oOUpNN0VGSlprRHJWemlLNjdZUGxGWG5DWE43ck94cFpPcEJJUjJtT2EtUENjd3ZUSjNGdHNEd0pwdXpJT0xwVENSMWtVdVBFaGhMVWdQQklHU1ZfM21WbnU3Nk41NHhuaVRmdFhkekhxaWJPVDR0ejhvQ0wzcW16Mk1zV1J4RkRqSko5WW1ZV2duMUZNQThqU2VTd3lkS3JzMmFod0YtYUctYnR0Q1VOMEw0N3hLUFBkb2NSR2JvUzZHLXBCR0RuaVBhaFAtcEZseFYyQ3otX1BKSm9DWGFBT01PLS0xTQ?oc=5",
-      "age": "2d ago",
+      "age": "3d ago",
       "date_iso": "2026-12-26T01:05:00+00:00"
     },
     {
@@ -44,17 +71,8 @@
       "summary": "Google launches $850 million Los Teros data center in Uruguay TechRadar",
       "source": "TechRadar Pro",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSUVoSWwwamV2Q2p3bWtqQU1yRWRZZzJIMnF4SFVzWnBRMFNJc0w1Q215MjhPaTlucEdHRUlRT0dBdmo0c2tkV3U3NW5paFJ3UXd1OFU5OTA2YjhIRHdxaE9UQnNHUVBZYkhSaDRVc1BpeHJscHczLUhiXzJpaS00UWR4ekdzZGRUMDd1RU5jSTRLWUt2ZXVONWhQM0x0a0N6dUdhRjd0aUdOUjRJYjBBdHJBa0lESHJNLVNScjFIS1ZYRkJaSXpSMy1BME5kS2gzU2FianRKRFZNM0hxSDc4T1Eyc1RIRDR3WnIwcExrakk?oc=5",
-      "age": "2d ago",
-      "date_iso": "2026-12-25T21:20:00+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
-      "summary": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others Tom's Hardware",
-      "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPSXNWeHpWbU1yQ2prLUJ3QUxvWV9vOTRVVGlZRGV5YjZPUkFCc2UtOWhuRGtHSUNnUTEybldIbV9hWjhDSm1tYjN4djRGM2l4cDZ5LXpHVXZEX19OLWVFUjdKR3ZkNjZVRXhuZ0JudS04MzExSWkwSkp4dTB5NGhNdE51Sl9xMElxcE12WGtJRlVHMThrZlVfeWFJMDE1MEtfTFI5TUM2RnNZbkktQ3B3VENrdmFvWGRnT2h1UDVhYXNVZU04OUxqcTV5alcyX3JOM245Sl8tOVVhcU9zc0FSRFFNQWpZRU81bHg1RGQ2UDZCbHIzQ2lNZzR3dThad0RtUnBoNXMwWWh0Um03MXRqR3NNaktPeVI3bnBhM1NtaFV4YWpGLUp0TUN6Xy1tYll6LTY2U0tPMDRObllrTkp0d2Y5V25CMlRpanVyZHFLLWgxTVZYQlEyTjVlVWR3bzExdFBQSkw2NWhWWVIwdWhxNW45d0FBZw?oc=5",
       "age": "3d ago",
-      "date_iso": "2026-12-25T14:30:00+00:00"
+      "date_iso": "2026-12-25T21:20:00+00:00"
     },
     {
       "category": "gpu",
@@ -62,26 +80,8 @@
       "summary": "China's supercomputer champion looks to break US AI hegemony with first 288GB GPU TechRadar",
       "source": "TechRadar Pro",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS3ZUZ0NsYVhOZ0JHbUJ6TlRRUmRVeUltOWZyb2U0dTVxRW8yb19qcDBKVWg1V2JlWklKQlgydUtBWk5EY2RsRUp0bHJhdnBxUVJUWUI0M1FBaElCQ0RZWXduYnB6ZFRmZGhKR1hVWEotZVBoeUFKTWFLb2R2LVFEWjZlVElXWlVObHpLNGpOeXhWckhNeDRBMWNyWHhOV2Y1M1Z4SXA1UXJmMEcxT2lB?oc=5",
-      "age": "3d ago",
+      "age": "4d ago",
       "date_iso": "2026-12-24T22:10:00+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center — Entergy initially offered farmers less than $2,000 for power lines",
-      "summary": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center — Entergy initially offered farmers less than $2,000 for power lines Tom's Hardware",
-      "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNd2xZb2t5RHlfVlFFVEhDT08wU003SGREUGxwWW1naVBqUmhQZ0dJRWpkRFN6aUdUYUc4LXRlVEJ3eDBXS0lnUGRhcGs0R0NNWUp6b0dENzhNNEdFb0dxcWswZE44SWRxYk03TzdPdVU3WmtMMnpmSWp4bW1RTXd5SVRQSmRSUncwQVBaZ0lvR0xjazNXR3hNaEJmN2ZlS0NfRmoyanpvRDJNWC1jVGctb1dNVE5XNXVGdTVEMm1JZTBsSk04QjF1QkRGOXFSODUwQV9wbmtMREpyVzcxLVhIVzhVVHhKd0lQN1lsNDV1S2N0TlJ5MnBmcUlOS0dpM0hWNmhNQWxQaDFmb1R5b283eEtreklvMFA4c1lWWXY0ekpxNjNjcU1MclJvd0M?oc=5",
-      "age": "4d ago",
-      "date_iso": "2026-12-24T12:00:00+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify stripped hardware as e-waste scrap for a 50% markup",
-      "summary": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify stripped hardware as e-waste scrap for a 50% markup Tom's Hardware",
-      "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQa0I5UlVNODM2LUhxYUthWXN6RTBEQTFxOTk2VW5MdjdXSlp2ekQySVpoMVRMSFBaNFRQdXB0ZWV1SjJUd0FMRVlwSklQNFgxY2lGdUltTHdBeDZjd1NQOUM4ZFMxUDhDWnU2NzdiLXVMUGJ3TzQzMVlKQXJnUXFaQnI1TlRreXh5ZzFFaGxsMWxmUVlsWk9KT2ZMZUtyajJJNHNkRnNPNmROYzdMTDJlUTVpZE8tYXlhM1Z2Y0xQdko3ZFpmZnJUcFZpVmdpSE5Rb3JfTkhxeXlrTDkydXhqMjZ4X1JXVXR2NmpJM1VKRDF4dDEtUHhWQVZPSWpHUUJmRlh6RW5FbHM2RVUzdEdQMDBvbHYyOUZpZnJuanRhaFB6M1lOOW9oNTQ1WTg?oc=5",
-      "age": "4d ago",
-      "date_iso": "2026-12-24T11:00:00+00:00"
     }
   ]
 }
