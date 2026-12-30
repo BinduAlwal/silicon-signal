@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-12-29T15:31:35.713607+00:00",
+  "generated_at": "2026-12-30T14:48:30.674967+00:00",
   "item_count": 9,
   "items": [
+    {
+      "category": "infra",
+      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+      "summary": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech",
+      "source": "The Register",
+      "link": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+      "age": "1h ago",
+      "date_iso": "2026-12-30T13:11:00+00:00"
+    },
+    {
+      "category": "gpu",
+      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+      "summary": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks Tom's Hardware",
+      "source": "Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPUElmWUEzNVVLcWl6bWJoQmRvR3dPR19yNThZLTZTcEtITzlqOG85ZXlIRDRvcEJNUV9iSGVEc005QUNabWZIM3ZHWnZjUHFRRjF5ZnVPdFJnMm82VGFOWkJQV2xEUFpwSTVESkxuMHQxbncwb25CQnhzQjNzWjZZbUhPOHU5empCQktjRWMtVHFjdElxRzRaRWdxS2lka2d0dUZZdWZqRTJHZlh5ZkRLNXFySmFSTGdia3R1UWU3blhNTHpQWG1ZZk1vaEZIQmRFNjlVWWdvRzROTHlySUktSmpadVZxdE8tTWpNVUE1aGxkV3pVUWpUWGFyYXFlT01GYVZtSU54Z0xXVFp2YUdxbXBXbmJZMW9IVzE5UmE1ckpIOUxGMEljNWYwTVFwcWVJVzFaQWdDRkItYXZsS18wM0tLdw?oc=5",
+      "age": "17h ago",
+      "date_iso": "2026-12-29T20:49:42+00:00"
+    },
     {
       "category": "gpu",
       "title": "The 10 Biggest Intel News Stories Of 2026",
       "summary": "The 10 Biggest Intel News Stories Of 2026 CRN",
       "source": "CRN",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1lsenpwQ1plaVBFZzRfWEM0Uk5CMEtKdE5nbzJXUE83WE14T3lpV0pseHZ5ejFBMWhxb2h6Y3RwSThYWkpXdTRqbERVd0VtRTl5VmZHZjZMNGppTmItekFVb1BaRWFIRnRLWm9MUldZMVkyYzRKRkRZSUp3T2FxMndta0tVZG5la0F0T29nN3pFQS1lTFZ5aTRB?oc=5",
-      "age": "just now",
+      "age": "23h ago",
       "date_iso": "2026-12-29T15:00:00+00:00"
     },
     {
@@ -17,26 +35,17 @@
       "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
       "source": "DataCenterDynamics",
       "link": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
-      "age": "7h ago",
+      "age": "1d ago",
       "date_iso": "2026-12-29T08:01:00+00:00"
     },
     {
-      "category": "infra",
-      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
-      "summary": "How many ineligible services fit on the head of a pin?",
-      "source": "The Register",
-      "link": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
-      "age": "14h ago",
-      "date_iso": "2026-12-29T01:28:51+00:00"
-    },
-    {
       "category": "gpu",
-      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million AI server smuggling conspiracy — embattled firm faces fines up to twice the alleged fraud proceeds",
-      "summary": "Singapore charges former Nvidia customer Megaspeed over $162 million AI server smuggling conspiracy — embattled firm faces fines up to twice the alleged fraud proceeds Tom's Hardware",
-      "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOSVI4Y1k0T0lOME1ISnZQRWI1aThnSnQ2Qi1qMDh6THpJYldHOWZZMUhJX2JCRE4wd2JlVVJSV0ZubUFhMTdtNjhSWmw4cXoxUkdKX0hKUklUcU1tR2laZFUzemhQU0NKREQzR2hfVmMybktaX2dRYndRS3NsdHRNdnYzcWFCN3VKOEd6cDdka1RQWHhJSjFudHFHQWhMalNuWllHakdocXJLNlowbFkzZm40OXhlejNVcmE5bWttSmdjNVA5ZjRiX2FaY3NNY09nV2lyMFU5VUZPOWdLVng1R2lUMFQ0UWxRNEVRTXpsekpsZU9yUmt6MlI3a09YdEJVNXVNd24wTzVNTUVDNEpta3lsUDRnNGZNVjlIYXYtZlFZQTZpa29mSlJEaERCcmViZ09KeHhKeG1YbUJocFRFQQ?oc=5",
-      "age": "1d ago",
-      "date_iso": "2026-12-28T13:28:14+00:00"
+      "title": "ASUS Quietly Dials Back Next-Gen GPU Hype Ahead Of CES 2027 ROG Event",
+      "summary": "ASUS Quietly Dials Back Next-Gen GPU Hype Ahead Of CES 2027 ROG Event HotHardware",
+      "source": "HotHardware",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRTBlN2JYblowdGxrUkNkbjdhN19ZM2ZzMnBJSVMzdmhLZ3V5cEFBUzQwdmZlYmZFUmU3SVJNSG5zOWFCTkFLb1MyWnJmMXdZcmRaUTdHN3FNUkZzeElTeFNVaG50aWpDamtLUzRhazVJZ0FxbHdJS05ERm4tT1JmSnlHWXVWeGhzdTJrMmZJYzhFUHNGOWN0Q0J5dFA0RXc?oc=5",
+      "age": "2d ago",
+      "date_iso": "2026-12-28T14:33:00+00:00"
     },
     {
       "category": "infra",
@@ -44,7 +53,7 @@
       "summary": "US data center permits jumped 83% to 2,080 in 2026, tracker says — nearly half were in Virginia, where the busiest county has paused votes on new projects Tom's Hardware",
       "source": "Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVVMzTWxTV0Nzc2hvTUV6bWRMU3Y0dk5VMnhPUFVzMjZYNEdqTzV0NWNwZDRhSWNIUmxuaktFWWZpeDlSLU1pU2FKWWZ4ZVY5SUtVYzMwSHQwNHRjNm8xdDhxQTlIbXc5UlVMOGVJMU5KUXVOSG02MzFfTVdpUXpfcFdqRHNXNjgzbUs5NmRlWTNsTjFzYXZMdnpEOUFDTk9kLWF2UzlVdEpLR3MwMnlHVlBCOENtc1RpamdnVWk4YV9heVpsTXZxUTNBLVNXYnNscXNZVUFGQXk3U0VZLWpjNWt4T3VERjVZV2tfU2pCYnZEVS1VTGFjTlBGNnhKQmJrYWFYQ1hPSE9rNFpnWVpqYlUwVFRaanFEUnlMV2QxNVd6NWQ2R3oyWi0yTlVuSDZhQjB3ZkZueFA?oc=5",
-      "age": "1d ago",
+      "age": "2d ago",
       "date_iso": "2026-12-28T12:24:33+00:00"
     },
     {
@@ -53,7 +62,7 @@
       "summary": "Nvidia's China troubles could hand Intel its biggest AI breakthrough yet TechRadar",
       "source": "TechRadar Pro",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdTA2b0ExQzE4a0hNaG5yUXMweXgxSVUzNHNicHp2TThKT1laSDJ4N0Ywc3Zrc2lmZmNPN0lyOFRXOTBHM2FPT1c3Q1dPeklIRkJ6WDB3MzZTU2RnMzU5QnJBTC1JZ2tOcWNmY25MNFJQNVViOFhXbTVLMENmU0FLR2VrOTBvdGRtbWI1T1NqZm5VS1BYSUxUeE5HOEtndXRVXzZTWmg0VTFvZlBCb3p3NnBzMXNqYWJCc0NtUW90cmJSdHJOLWtWSFNObHVtc3luc3lnQWtSdkwzTFlUdXdVNzlEOTJTVXRrdkNnWjhNeXAtbkg2UUpEZ2xINGVNZ25YQXZieWNIMUFxQXI2MDhR?oc=5",
-      "age": "1d ago",
+      "age": "2d ago",
       "date_iso": "2026-12-27T23:05:00+00:00"
     },
     {
@@ -62,8 +71,8 @@
       "summary": "A new AI architecture cuts inference energy by over 96% TechRadar",
       "source": "TechRadar Pro",
       "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxPMjg0cE92aTdlOTRoaWVGQm95dDg2dzBfdU1TTzhGTVR2bjNpdzRXaXBpQXlKU3A1WVp4eGlBaTFHM0Q2Rnp4bHAwMVR4ZlJWLVRISVRGSzlVYlNzUkJlUTZHcnQwTXBxdG1iZU9BdVhOUVU1YWtnajlBVDlLazdzV05jdTBhNWJaYmxsaUFVaXh6Wnh1M05tSzB0cmwtRzc5NzZQdXNZZWlxel9Rc0JwNGhuWDZ4UWdOcnc5WmtfZF9oOUpNN0VGSlprRHJWemlLNjdZUGxGWG5DWE43ck94cFpPcEJJUjJtT2EtUENjd3ZUSjNGdHNEd0pwdXpJT0xwVENSMWtVdVBFaGhMVWdQQklHU1ZfM21WbnU3Nk41NHhuaVRmdFhkekhxaWJPVDR0ejhvQ0wzcW16Mk1zV1J4RkRqSko5WW1ZV2duMUZNQThqU2VTd3lkS3JzMmFod0YtYUctYnR0Q1VOMEw0N3hLUFBkb2NSR2JvUzZHLXBCR0RuaVBhaFAtcEZseFYyQ3otX1BKSm9DWGFBT01PLS0xTQ?oc=5",
-      "age": "3d ago",
-      "date_iso": "2026-12-26T01:05:00+00:00"
+      "age": "4d ago",
+      "date_iso": "2026-12-26T01:10:26+00:00"
     },
     {
       "category": "infra",
@@ -71,17 +80,8 @@
       "summary": "Google launches $850 million Los Teros data center in Uruguay TechRadar",
       "source": "TechRadar Pro",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSUVoSWwwamV2Q2p3bWtqQU1yRWRZZzJIMnF4SFVzWnBRMFNJc0w1Q215MjhPaTlucEdHRUlRT0dBdmo0c2tkV3U3NW5paFJ3UXd1OFU5OTA2YjhIRHdxaE9UQnNHUVBZYkhSaDRVc1BpeHJscHczLUhiXzJpaS00UWR4ekdzZGRUMDd1RU5jSTRLWUt2ZXVONWhQM0x0a0N6dUdhRjd0aUdOUjRJYjBBdHJBa0lESHJNLVNScjFIS1ZYRkJaSXpSMy1BME5kS2gzU2FianRKRFZNM0hxSDc4T1Eyc1RIRDR3WnIwcExrakk?oc=5",
-      "age": "3d ago",
-      "date_iso": "2026-12-25T21:20:00+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "China's supercomputer champion looks to break US AI hegemony with first 288GB GPU",
-      "summary": "China's supercomputer champion looks to break US AI hegemony with first 288GB GPU TechRadar",
-      "source": "TechRadar Pro",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS3ZUZ0NsYVhOZ0JHbUJ6TlRRUmRVeUltOWZyb2U0dTVxRW8yb19qcDBKVWg1V2JlWklKQlgydUtBWk5EY2RsRUp0bHJhdnBxUVJUWUI0M1FBaElCQ0RZWXduYnB6ZFRmZGhKR1hVWEotZVBoeUFKTWFLb2R2LVFEWjZlVElXWlVObHpLNGpOeXhWckhNeDRBMWNyWHhOV2Y1M1Z4SXA1UXJmMEcxT2lB?oc=5",
       "age": "4d ago",
-      "date_iso": "2026-12-24T22:10:00+00:00"
+      "date_iso": "2026-12-25T21:20:00+00:00"
     }
   ]
 }
