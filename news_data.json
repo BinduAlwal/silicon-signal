@@ -1,42 +1,69 @@
 {
-  "generated_at": "2026-12-31T14:59:16.900580+00:00",
+  "generated_at": "2027-01-01T15:29:15.357840+00:00",
   "item_count": 9,
   "items": [
+    {
+      "category": "gpu",
+      "title": "The rise of the alt AI accelerators",
+      "summary": "Nothing like a GPU shortage to focus minds and open pockets",
+      "source": "The Register",
+      "link": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+      "age": "6h ago",
+      "date_iso": "2027-01-01T09:14:00+00:00"
+    },
+    {
+      "category": "policy",
+      "title": "US to set 15% tariff on refined copper imports",
+      "summary": "New year, new costs",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
+      "age": "16h ago",
+      "date_iso": "2026-12-31T22:30:31+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "China's largest-ever AI data center is already suffering from bottlenecks, despite 300 gigawatts of power capacity",
+      "summary": "China's largest-ever AI data center is already suffering from bottlenecks, despite 300 gigawatts of power capacity TechRadar",
+      "source": "TechRadar Pro",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ3hSeGdDbzYtMGppcVlIRDhQZDNhcjNaLUZOVWx0XzRMWUhMTDZBaXc4N2dGRUdOcjRzVUdVWndIWFZES2VmYW5vVjRRS2NZT1FrcXFKeHN4SEhTbUJtVzB3cU9LcVBSVVVUeDMyOG9VWXpkUU9LY0RjbS1oY0xSZTNjZUREajltN3VJb2cwaVNCb3YtaDk0Xy1EcFgyZ2VMQmVxUnZMb1VhazZtZndpenNQem1NUVNqZWVnQ2p6VTVIaVFySGJlb2JoYzdFc1lvaGxQdVdLWlhaQQ?oc=5",
+      "age": "17h ago",
+      "date_iso": "2026-12-31T22:20:00+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+      "summary": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect Tom's Hardware",
+      "source": "Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPdW5ndjd3WGdEVXYwOW5UcmV3d2xYTUZrMml5clFkZDhteENNMk1TQk5sdjF0c2N2RkJTbEE2ZkszTjBLSktIU0FWcENWNTNaSmhGbXBOd3dzcWhpR2g3SHdfZG5QVmt0ZnJDRzMtanJWdDVmTDhIbnpEdkl6bEtNUVRpRWUtWkxDRExwemxmNmdkT3FUSExrX09CVkNvdUV4Z1VuVEM1elJ3NHZ6bUdodjduNFZneURoUzU2N3VpdlQ4MWlXckRpNGp5Y2dHbU1yTU5pTkZ0Q2ZIUzd6SWRaZldRZXFnVG9qVVI4VXZNc0xpOWx5eFlCSlFidDJ5RFJ4SzA2UHM0VzJMNkN2MHplV2Q2MUxIeWJWa3V6NnI0TXg?oc=5",
+      "age": "21h ago",
+      "date_iso": "2026-12-31T18:10:58+00:00"
+    },
+    {
+      "category": "infra",
+      "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+      "summary": "Requires $8bn in additional capital spending",
+      "source": "DataCenterDynamics",
+      "link": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+      "age": "22h ago",
+      "date_iso": "2026-12-31T17:03:00+00:00"
+    },
     {
       "category": "gpu",
       "title": "Acorn A3000 finds new life in a modern desktop companion",
       "summary": "\"There's something rather satisfying about a modern Arm microcontroller emulating its 1980s ancestor.\"",
       "source": "The Register",
       "link": "https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707",
-      "age": "1h ago",
+      "age": "1d ago",
       "date_iso": "2026-12-31T13:44:59+00:00"
     },
     {
-      "category": "gpu",
-      "title": "Ruby 4.1.0 addresses the RAMpocalypse",
-      "summary": "The latest release cuts memory usage by 16% on railsbench, adds per-Ractor garbage collection, readies ZJIT for production, and expands post-quantum crypto support",
-      "source": "The Register",
-      "link": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
-      "age": "2h ago",
-      "date_iso": "2026-12-31T12:30:00+00:00"
-    },
-    {
       "category": "infra",
-      "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
-      "summary": "Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028",
-      "source": "The Register",
-      "link": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
-      "age": "5h ago",
-      "date_iso": "2026-12-31T09:15:00+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "Bringing old OSes back to life on modern hardware",
-      "summary": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?",
-      "source": "The Register",
-      "link": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
-      "age": "18h ago",
-      "date_iso": "2026-12-30T20:01:59+00:00"
+      "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+      "summary": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail Tom's Hardware",
+      "source": "Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPTTdhb2FacEYxV0h5RkdLWEhMQ1JtZWJ3My12bGFYUDB2OGtZeVN1ZGZJLWhhRHRwQkxiWXpBcmRGaC1NbTV1QVdqZkN5dU5TQ1R5dTJGcnFqQnloMHdldlVfR2pJWDZtOGN3R2NpYmo1OWc2T1EzZ25BM19La2x6b0phTXFyN180bi1XaFY3UHBLU1BNUjNidHdIdTR4ZkE2V1RBQ0JlS3lwcVlBQVozQ3d2cVBzblJGUjRXNndaN0JCVk41ZzNDNENPelV1OHRESzJjakNQQmFhQXI2RWZKZnpBeTBRWEpsNDVTUnlmNDhkaVB4eDNrVWZJRkxUa2pZMTE1OTROcEZKeHhlRmppVEVSMmNfc1otUmFJcWJLUThaMTFYR2FGendtckEyU0hBQWxpV2s5d0ZNR2x1N1lVUg?oc=5",
+      "age": "1d ago",
+      "date_iso": "2026-12-31T12:44:28+00:00"
     },
     {
       "category": "infra",
@@ -44,44 +71,17 @@
       "summary": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips — increasingly common scheme gives front companies financing and political backing to buy substantial quantity of AI chips Tom's Hardware",
       "source": "Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOMzVUQ0pka0NhZFRVTWhNbXk1em0xX2NWZWdCUVlwXy02OGVlTy1vdmozNmlQSXgzSkNvMkZNN1cyV3NwZFVxaEI5dlBUSHVPVWhBV2hBYkttXzZydkc5XzI4ekZJTXZNbGdsMHRNcWhhZGFDTlhqei1RR2x4SVowTms1YlVjTk1TTnpmLVBOZkdmcHA2aWtRS3hnYUZnV2w0eXdfeEd2eVZrMEpFZmtPQUdrZGJTamtERjRQbXh4eC1hNlkyYXhJenFFdUdvRnFJNDVPMHdvUkRTbDdxUGR3ZE9RY2VJamlQTWJUMUtyQmp3M2NSbkZGNVhkTDNMOUtHbFBNY1FacklyLV85d214MkV2NlRpYWxweDlnTnZ5NEF3T2xzVFgwWHFMU0hNR1l5TEw1RUtZNk1KTkpUSlJkLVpKSVM4ajlSNmZSWmtEajZ0eGRZVUhkdzRraGVDQmhxaEppdUlpelk3Nm5la3lGRWxCWEpNTGppZ2UxaWdBSTRlVEREa0FtYnNDdEZQdkk5cUx5V3RTd0tCaW8?oc=5",
-      "age": "21h ago",
+      "age": "1d ago",
       "date_iso": "2026-12-30T17:45:00+00:00"
     },
     {
       "category": "gpu",
-      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
-      "summary": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks Tom's Hardware",
+      "title": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extreme hotspots",
+      "summary": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extreme hotspots Tom's Hardware",
       "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPUElmWUEzNVVLcWl6bWJoQmRvR3dPR19yNThZLTZTcEtITzlqOG85ZXlIRDRvcEJNUV9iSGVEc005QUNabWZIM3ZHWnZjUHFRRjF5ZnVPdFJnMm82VGFOWkJQV2xEUFpwSTVESkxuMHQxbncwb25CQnhzQjNzWjZZbUhPOHU5empCQktjRWMtVHFjdElxRzRaRWdxS2lka2d0dUZZdWZqRTJHZlh5ZkRLNXFySmFSTGdia3R1UWU3blhNTHpQWG1ZZk1vaEZIQmRFNjlVWWdvRzROTHlySUktSmpadVZxdE8tTWpNVUE1aGxkV3pVUWpUWGFyYXFlT01GYVZtSU54Z0xXVFp2YUdxbXBXbmJZMW9IVzE5UmE1ckpIOUxGMEljNWYwTVFwcWVJVzFaQWdDRkItYXZsS18wM0tLdw?oc=5",
-      "age": "1d ago",
-      "date_iso": "2026-12-29T20:49:42+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "Intel May Skip Xe4 Druid Gaming GPUs Over Brutal Market Margins",
-      "summary": "Intel May Skip Xe4 Druid Gaming GPUs Over Brutal Market Margins HotHardware",
-      "source": "HotHardware",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pVVJRTWtKZEtYV29JUGstMVB2Wng3cm01RWZNVE9hSDJkNkI2blBVSGt6anVlYldrX0hrTTZZdGFuZ1N1WmtWajRkQUtJUkQ1cFZUMFkzdm42MGlZcHQ4XzY1clc5U3BabnFrMlR3dURWT00?oc=5",
-      "age": "1d ago",
-      "date_iso": "2026-12-29T18:55:00+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "Moore Threads Unveils 96GB MTT S180 GPU With Triple The RTX 5090's VRAM",
-      "summary": "Moore Threads Unveils 96GB MTT S180 GPU With Triple The RTX 5090's VRAM HotHardware",
-      "source": "HotHardware",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdVJIczJLeWZkR3h1TmlzWTdJeE5YZTY5aFludHc1RDhLMFAxWUtLRndZZVdxWlRsVnhMOGlrT2w0eVF2Rm9aaWF5X0Z5aV9BSnduY1Bmc2tnb1RWYUVjdndFcEs2SGZfa213VGY3TUNqdi1jSjd0LWVVNE56LWlOX0dhZzh6djBKdnk2Mjhvc2NiaVFlUUJtSkVSZW5uVTJa?oc=5",
-      "age": "1d ago",
-      "date_iso": "2026-12-29T17:55:00+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "5. AI Data Center Boom Drags Down Intel’s PC Business | The 10 Biggest Intel News Stories Of 2026",
-      "summary": "5. AI Data Center Boom Drags Down Intel’s PC Business | The 10 Biggest Intel News Stories Of 2026 www.crn.com",
-      "source": "CRN",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTlpheGZpRjVEaGtTTEJRWFVJdm5XbE4tWjZMUzR5Ym1SNmdtdUlGMmo4YWR0am1EZ25JNW5ySmRGVWVxS1AwU1FtaVZJYzBVRFBONC0yZEh3WDVoWWVWV0oxVVFfdTNVbngxTEQ0Rmo5ZDU2eFVlVGFZWFBPTGpENkp5OTlibVJfcHJCZDNzamJ6QVUzbk5kYXRETmpKSUVKcUxn?oc=5",
-      "age": "1d ago",
-      "date_iso": "2026-12-29T15:00:00+00:00"
+      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOM05yemVHQ0ZrcFNqelNtaFV0RHB0akxLV2lBY01HSHdrQjdpUHpLeW9JUzJiOXlPdmtLRWxvTWUtSlpjWTI5LWpnZ21raWEzTjRiUjQweVBYaGxaOGJKOS1LYmd5NWZoZllRclBKQkgwc203ZG1DeUdVcWVzbFJyaVNodnIzUjJFUTN6MGFwY18zdDZvbS15SThaTUE2NHFLVnZTYlRGSGZMMTRqZW9RWmdadXNQa1MzVjAzQTJiV0EyTWxkd05TOEhQZVJEUGZEYnNvMXlaQ19FS3NUTklDUUlNQXVybC1Pa0NWM1RIaTZ1WEZDelhzd2lkYVJVWE5NcVE0MmhCMzlaRzNOcVZZLWJ5SlZKVFdjS0Z0TTZyQXUxMnJVY21pTHNPRU5JOG9FV0J6SW1rbkdVaFlya215RU1ITC1rRWxPdmJYWkh6TFh1bDZyYldVOWR3T0dXY0xX?oc=5",
+      "age": "2d ago",
+      "date_iso": "2026-12-30T12:40:00+00:00"
     }
   ]
 }
