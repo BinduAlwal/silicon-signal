@@ -1,14 +1,41 @@
 {
-  "generated_at": "2027-01-01T15:29:15.357840+00:00",
+  "generated_at": "2027-01-02T14:11:14.908121+00:00",
   "item_count": 9,
   "items": [
+    {
+      "category": "infra",
+      "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+      "summary": "Megawatt GPU racks need more than a bigger plug so engineers are rethinking how to feed them",
+      "source": "The Register",
+      "link": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+      "age": "3h ago",
+      "date_iso": "2027-01-02T10:15:00+00:00"
+    },
+    {
+      "category": "gpu",
+      "title": "Qualcomm’s SME Implementation",
+      "summary": "Accelerating matrix multiplication is a hot topic thanks to the machine learning boom.",
+      "source": "ChipsAndCheese",
+      "link": "https://chipsandcheese.com/p/qualcomms-sme-implementation",
+      "age": "9h ago",
+      "date_iso": "2027-01-02T04:56:02+00:00"
+    },
+    {
+      "category": "edge",
+      "title": "Tesla Defends Optimus Soccer Demo After Viewers Call It Fake",
+      "summary": "Tesla Defends Optimus Soccer Demo After Viewers Call It Fake HotHardware",
+      "source": "HotHardware",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzh5aGUzZ1ctX1plM3ZzT0trRlRXLWpCNkVzNmtJdDV5NnFWUV9IV25UbGVvNGJpdHdkeEN3cGM0dC1ZdXhTbjhTWHFtU0g5dTg4MmI3LXNVazkzN3dha0s5aG1OSGlYaHFrQnJjYUdnWHRnUkZHbW9SOEplaGVMVEQ2NzR1cU9RV0V1SDVuV0xzQXM?oc=5",
+      "age": "23h ago",
+      "date_iso": "2027-01-01T14:31:00+00:00"
+    },
     {
       "category": "gpu",
       "title": "The rise of the alt AI accelerators",
       "summary": "Nothing like a GPU shortage to focus minds and open pockets",
       "source": "The Register",
       "link": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
-      "age": "6h ago",
+      "age": "1d ago",
       "date_iso": "2027-01-01T09:14:00+00:00"
     },
     {
@@ -17,7 +44,7 @@
       "summary": "New year, new costs",
       "source": "DataCenterDynamics",
       "link": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
-      "age": "16h ago",
+      "age": "1d ago",
       "date_iso": "2026-12-31T22:30:31+00:00"
     },
     {
@@ -26,7 +53,7 @@
       "summary": "China's largest-ever AI data center is already suffering from bottlenecks, despite 300 gigawatts of power capacity TechRadar",
       "source": "TechRadar Pro",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ3hSeGdDbzYtMGppcVlIRDhQZDNhcjNaLUZOVWx0XzRMWUhMTDZBaXc4N2dGRUdOcjRzVUdVWndIWFZES2VmYW5vVjRRS2NZT1FrcXFKeHN4SEhTbUJtVzB3cU9LcVBSVVVUeDMyOG9VWXpkUU9LY0RjbS1oY0xSZTNjZUREajltN3VJb2cwaVNCb3YtaDk0Xy1EcFgyZ2VMQmVxUnZMb1VhazZtZndpenNQem1NUVNqZWVnQ2p6VTVIaVFySGJlb2JoYzdFc1lvaGxQdVdLWlhaQQ?oc=5",
-      "age": "17h ago",
+      "age": "1d ago",
       "date_iso": "2026-12-31T22:20:00+00:00"
     },
     {
@@ -35,7 +62,7 @@
       "summary": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect Tom's Hardware",
       "source": "Tom's Hardware",
       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPdW5ndjd3WGdEVXYwOW5UcmV3d2xYTUZrMml5clFkZDhteENNMk1TQk5sdjF0c2N2RkJTbEE2ZkszTjBLSktIU0FWcENWNTNaSmhGbXBOd3dzcWhpR2g3SHdfZG5QVmt0ZnJDRzMtanJWdDVmTDhIbnpEdkl6bEtNUVRpRWUtWkxDRExwemxmNmdkT3FUSExrX09CVkNvdUV4Z1VuVEM1elJ3NHZ6bUdodjduNFZneURoUzU2N3VpdlQ4MWlXckRpNGp5Y2dHbU1yTU5pTkZ0Q2ZIUzd6SWRaZldRZXFnVG9qVVI4VXZNc0xpOWx5eFlCSlFidDJ5RFJ4SzA2UHM0VzJMNkN2MHplV2Q2MUxIeWJWa3V6NnI0TXg?oc=5",
-      "age": "21h ago",
+      "age": "1d ago",
       "date_iso": "2026-12-31T18:10:58+00:00"
     },
     {
@@ -44,44 +71,17 @@
       "summary": "Requires $8bn in additional capital spending",
       "source": "DataCenterDynamics",
       "link": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
-      "age": "22h ago",
+      "age": "1d ago",
       "date_iso": "2026-12-31T17:03:00+00:00"
     },
     {
-      "category": "gpu",
-      "title": "Acorn A3000 finds new life in a modern desktop companion",
-      "summary": "\"There's something rather satisfying about a modern Arm microcontroller emulating its 1980s ancestor.\"",
-      "source": "The Register",
-      "link": "https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707",
-      "age": "1d ago",
-      "date_iso": "2026-12-31T13:44:59+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
-      "summary": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail Tom's Hardware",
-      "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPTTdhb2FacEYxV0h5RkdLWEhMQ1JtZWJ3My12bGFYUDB2OGtZeVN1ZGZJLWhhRHRwQkxiWXpBcmRGaC1NbTV1QVdqZkN5dU5TQ1R5dTJGcnFqQnloMHdldlVfR2pJWDZtOGN3R2NpYmo1OWc2T1EzZ25BM19La2x6b0phTXFyN180bi1XaFY3UHBLU1BNUjNidHdIdTR4ZkE2V1RBQ0JlS3lwcVlBQVozQ3d2cVBzblJGUjRXNndaN0JCVk41ZzNDNENPelV1OHRESzJjakNQQmFhQXI2RWZKZnpBeTBRWEpsNDVTUnlmNDhkaVB4eDNrVWZJRkxUa2pZMTE1OTROcEZKeHhlRmppVEVSMmNfc1otUmFJcWJLUThaMTFYR2FGendtckEyU0hBQWxpV2s5d0ZNR2x1N1lVUg?oc=5",
-      "age": "1d ago",
-      "date_iso": "2026-12-31T12:44:28+00:00"
-    },
-    {
-      "category": "infra",
-      "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips — increasingly common scheme gives front companies financing and political backing to buy substantial quantity of AI chips",
-      "summary": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips — increasingly common scheme gives front companies financing and political backing to buy substantial quantity of AI chips Tom's Hardware",
-      "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOMzVUQ0pka0NhZFRVTWhNbXk1em0xX2NWZWdCUVlwXy02OGVlTy1vdmozNmlQSXgzSkNvMkZNN1cyV3NwZFVxaEI5dlBUSHVPVWhBV2hBYkttXzZydkc5XzI4ekZJTXZNbGdsMHRNcWhhZGFDTlhqei1RR2x4SVowTms1YlVjTk1TTnpmLVBOZkdmcHA2aWtRS3hnYUZnV2w0eXdfeEd2eVZrMEpFZmtPQUdrZGJTamtERjRQbXh4eC1hNlkyYXhJenFFdUdvRnFJNDVPMHdvUkRTbDdxUGR3ZE9RY2VJamlQTWJUMUtyQmp3M2NSbkZGNVhkTDNMOUtHbFBNY1FacklyLV85d214MkV2NlRpYWxweDlnTnZ5NEF3T2xzVFgwWHFMU0hNR1l5TEw1RUtZNk1KTkpUSlJkLVpKSVM4ajlSNmZSWmtEajZ0eGRZVUhkdzRraGVDQmhxaEppdUlpelk3Nm5la3lGRWxCWEpNTGppZ2UxaWdBSTRlVEREa0FtYnNDdEZQdkk5cUx5V3RTd0tCaW8?oc=5",
-      "age": "1d ago",
-      "date_iso": "2026-12-30T17:45:00+00:00"
-    },
-    {
-      "category": "gpu",
-      "title": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extreme hotspots",
-      "summary": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extreme hotspots Tom's Hardware",
-      "source": "Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOM05yemVHQ0ZrcFNqelNtaFV0RHB0akxLV2lBY01HSHdrQjdpUHpLeW9JUzJiOXlPdmtLRWxvTWUtSlpjWTI5LWpnZ21raWEzTjRiUjQweVBYaGxaOGJKOS1LYmd5NWZoZllRclBKQkgwc203ZG1DeUdVcWVzbFJyaVNodnIzUjJFUTN6MGFwY18zdDZvbS15SThaTUE2NHFLVnZTYlRGSGZMMTRqZW9RWmdadXNQa1MzVjAzQTJiV0EyTWxkd05TOEhQZVJEUGZEYnNvMXlaQ19FS3NUTklDUUlNQXVybC1Pa0NWM1RIaTZ1WEZDelhzd2lkYVJVWE5NcVE0MmhCMzlaRzNOcVZZLWJ5SlZKVFdjS0Z0TTZyQXUxMnJVY21pTHNPRU5JOG9FV0J6SW1rbkdVaFlya215RU1ITC1rRWxPdmJYWkh6TFh1bDZyYldVOWR3T0dXY0xX?oc=5",
+      "category": "cpu",
+      "title": "Intel Core Ultra 9 4950H Leak Shows First Nova Lake-H Laptop Benchmarks",
+      "summary": "Intel Core Ultra 9 4950H Leak Shows First Nova Lake-H Laptop Benchmarks HotHardware",
+      "source": "HotHardware",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOU1vV2tLTGp6eFBWMUhaRGdpSmtjNTFocGpTalBBRjExYmdkSExXTGYxVmtnZWNNOFBUU3VxVDN3MHdmaXBHVlZVSE1vb3ZDZjQwYzNJOHE3bFFEeUJ2REViQWFBcHFmRVUyUzZuOHdUOHE4Q3FDN1ZiRjlIOVFzbHBha0lrUE0xODROUERORzQyeG5GS3Y2emhn?oc=5",
       "age": "2d ago",
-      "date_iso": "2026-12-30T12:40:00+00:00"
+      "date_iso": "2026-12-31T13:23:00+00:00"
     }
   ]
 }
